@@ -3,7 +3,7 @@
 
 ![Bok 6: 3D](front_page_6.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|-----------------------
 21 |3D 1: klotet rör sig
 22 |3D 2: styra klotet

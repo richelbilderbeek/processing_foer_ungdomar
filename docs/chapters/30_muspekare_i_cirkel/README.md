@@ -1,12 +1,12 @@
 # 30. Muspekare i cirkel
 
-I den här lektionen ska vi lära oss hur man ser om muspekaren är inuti en cirkel
+I den här lektionen ska vi lära oss hur man ser om muspekaren är inuti en cirkel.
 
 \pagebreak
 
 ## 30.1. Muspekare i cirkel: uppgift 1
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 void setup()
@@ -31,7 +31,7 @@ Vad ser du? När blir cirkeln röd?
 
 ## 30.2. Muspekare i cirkel: lösning 1
 
-Cirkeln blir röd när du flyttar muspekaren rör sig i cirkeln.
+Cirkeln blir röd när du flyttar muspekaren in i cirkeln.
 
 ![Cirkeln blir röd](muspekare_i_cirkel_1.png)
 
@@ -40,7 +40,7 @@ Cirkeln blir röd när du flyttar muspekaren rör sig i cirkeln.
 ## 30.3. Muspekare i cirkel: uppgift 2
 
 Skapa en variabel: `float cirkel_mitten_x = 150;`.
-Ersätt de andra `150`erna i koden med `cirkel_mitten_x`.
+Ersätt de andra `150`:orna i koden med `cirkel_mitten_x`.
 
 \pagebreak
 
@@ -69,7 +69,7 @@ void draw()
 
 ## 30.5. Muspekare i cirkel: uppgift 3
 
-Lägg till följande rad i `setup`-funktionen:
+Lägg till följande rad i funktionen `setup`:
 
 ```processing
 cirkel_mitten_x = random(width);
@@ -106,8 +106,8 @@ void draw()
 ## 30.7. Muspekare i cirkel: uppgift 4
 
 Skapa en ny variabel: `cirkel_mitten_y`.
-I `setup` får den ett slumpmässigt tal upp till `höjd`.
-`cirkel_mitten_y` ersätter `100`s.
+I `setup` får den ett slumpmässigt värde upp till `height`.
+`cirkel_mitten_y` ersätter `100`:orna.
 
 ## Muspekare i cirkel: lösning 4
 
@@ -137,9 +137,9 @@ void draw()
 
 ## 30.8. Muspekare i cirkel: uppgift 5
 
-Skapa en ny variabel: `circle_diameter`.
-I `setup` får den ett slumpmässigt tal upp till `150`.
-`cirkelsektion` ersätter `80-talet.
+Skapa en ny variabel: `cirkel_diameter`.
+I `setup` får den ett slumpmässigt värde upp till `150`.
+`cirkel_diameter` ersätter `80`:orna.
 
 Vad är det som går fel?
 
@@ -174,8 +174,8 @@ void draw()
 
 \pagebreak
 
-## 30.9. Muspekare i cirkel: slutppgift
+## 30.9. Muspekare i cirkel: slutuppgift
 
 Skapa en ny variabel: `cirkel_radius`.
-I `setup` blir detta `circle_diameter / 2`.
-`cirkel_radius` ersätter `40`s.
+I `setup` blir den `cirkel_diameter / 2`.
+`cirkel_radius` ersätter `40`:orna.

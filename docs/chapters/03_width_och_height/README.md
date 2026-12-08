@@ -23,13 +23,13 @@ void draw()
 ![Dator](EmojiComputer.png)| ![Smiley](EmojiSmiley.png)
 :---------------------:|:-----------------------------:
 `size(800, 400);`      | 'Kära dator, gör ett fönster `800` pixlar brett och `400` pixlar högt.'
-`ellips(60,50,40,30);` | 'Kära dator, rita ut en oval `60` pixlar till höger, `50` pixlar nedåt, som är `40` pixlar bred och `30` pixlar hög'
+`ellipse(60,50,40,30);` | 'Kära dator, rita ut en oval `60` pixlar till höger, `50` pixlar nedåt, som är `40` pixlar bred och `30` pixlar hög'
 
 Skriv in koden ovan och kör den.
 
 ![`width` och `height`: intro](width_och_height_intro.png)
 
-## 3.2. Att ändra storleken av fönstret
+## 3.2. Att ändra storleken på fönstret
 
 Gör nu fönstret `128` pixlar brett och `128` pixlar högt, så här:
 
@@ -38,7 +38,7 @@ Gör nu fönstret `128` pixlar brett och `128` pixlar högt, så här:
 
 \pagebreak
 
-### 3.2. svar
+### 3.2. Svar
 
 ```prcoessing
 void setup() 
@@ -52,35 +52,35 @@ void draw()
 }
 ```
 
-## 3.3. nyckelord
+## 3.3. Nyckelord
 
-`width` och `height` är inbyggda i Processing,
+`width` och `height` är inbyggda i Processing.
 `width` betyder fönsterbredd
 och `height` betyder fönsterhöjd.
 `width` och `height` är viktiga,
 så att ditt program fortfarande ser bra ut när du ändrar storlek på skärmen.
 
-Nu funkar våra program bara för ett fönster av en viss storlek.
+Just nu funkar våra program bara för ett fönster av en viss storlek.
 Varje gång du väljer en ny fönsterstorlek måste du skriva in mycket kod igen!
 
-Om vi vet fönstrets bredd och höjd vet vi också hur bred och hög vår oval måste bli:
+Om vi vet fönstrets bredd och höjd vet vi också var ovalen ska ritas och hur stor den ska vara:
 
 - ovalens x-koordinat (hur många pixlar till höger) är halva bredden
 - ovalens y-koordinat (hur många pixlar nedåt) är halva höjden
 - ovalens bredd är fönstrets bredd
 - ovalens höjd är fönstrets höjd
 
-![Vad du vill säga](width_och_height.png)
+![Vad du menar](width_och_height.png)
 
 Processing känner till fönstrets bredd och höjd:
-Fönstrets bredd kallas `width` och höjden kallas `height`
+Fönstrets bredd kallas `width` och höjden kallas `height`.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
 `width` | 'Kära dator, ange här hur många pixlar brett fönstret är.'
-`height`| 'Kära dator, ange här hur många pixlar högt är fönstret.'
+`height`| 'Kära dator, ange här hur många pixlar högt fönstret är.'
 
-Dessa ord använder du om du vill veta
+De här orden använder du om du vill veta
 storleken på ditt fönster.
 
 \pagebreak
@@ -164,9 +164,9 @@ void draw()
 
 ## 3.7. Att rita en tredje cirkel
 
-![`width` en `height`: uppgift 5](width_och_height_5.png)
+![`width` och `height`: uppgift 5](width_och_height_5.png)
 
-Rita ut en tredje cirkel vars mittpunkt ligger i nedre vänstra hörnet.
+Rita ut en tredje cirkel vars mittpunkt ligger i det nedre vänstra hörnet.
 Använd `width` och/eller `height`.
 
 \pagebreak
@@ -192,7 +192,7 @@ void draw()
 ![`width` och `height`: slutuppgift](width_och_height_slutuppgift.png)
 
 - Gör fönstret 300 pixlar brett och 200 pixlar högt
-- Gör en fjärde cirkel vars mittpunkt ligger i nedre högra hörnet
-- Gör en femte cirkel vars mittpunkt ligger i mitten och är hälften så stor
+- Gör en fjärde cirkel vars mittpunkt ligger i det nedre högra hörnet
+- Gör en femte cirkel som har sin mittpunkt i mitten och är hälften så stor
 - Använd `width` och/eller `height` (ingen `100`, `150`,`200` eller `300`!)
 

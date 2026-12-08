@@ -1,12 +1,12 @@
 # 35. Funktioner 3
 
 Funktioner hjälper en programmerare att uttrycka sina tankar bättre:
-istället av att göra samma beräkning hela tiden, kan du göra detta
+i stället för att göra samma beräkning hela tiden kan du göra den
 på ett ställe.
 
-## 35.1. En simulation
+## 35.1. En simulering
 
-Vi vill skriva den följande kod:
+Vi vill skriva följande kod:
 
 ```processing
 int n_heads = 0;
@@ -28,27 +28,27 @@ void draw()
 }
 ```
 
-Vad trot att den gör? Kan du redan ser vad blir felmeldningen?
+Vad tror du att den gör? Kan du redan se vilket felmeddelande det blir?
 
 ### 35.1. Svar
 
 Det är en slantsingling-simulator!
 
-- `n_heads` och `n_tails` räknar hur ofta det var krona
-  eller klave. Datatyp av båda är en `int`: ett heltal.
-  Det stämmer, för att vi kan säga 'vi fick krona två gånger',
-  och det är konstigt att säga 'vi fick klave ett-och-halv gånger'.
-- `setup` funktion är tomt. Det är okej: vi behöver ej att rita saker
-- `flip_coin` är ett funktion som gör slantsinglingen
-- `CoinSide.HEADS` är ett värde av en uppräkning för sidorna av en mynt.
+- `n_heads` och `n_tails` räknar hur många gånger det blev krona
+  eller klave. Datatypen för båda är `int`: ett heltal.
+  Det stämmer, eftersom vi kan säga 'vi fick krona två gånger',
+  men det är konstigt att säga 'vi fick klave en och en halv gång'.
+- Funktionen `setup` är tom. Det är okej: vi behöver inte rita något
+- `flip_coin` är en funktion som singlar slant
+- `CoinSide.HEADS` är ett värde i en uppräkning av myntets sidor.
 - `++n_heads` är en förkortning av `n_heads = n_heads + 1`.
-  Vi läser `++n_heads` på svenska som 'öka `n_heads` med en',
+  Vi läser `++n_heads` på svenska som 'öka `n_heads` med ett',
   eller bara 'öka `n_heads`'.
-- `println` visar sig att kunna göra fler argument! Det är fint:
-  vi bara ger `println` fyra argument här av två olika datatype
-  och 'den bara funkar'. `println` är kanon!
+- `println` visar sig kunna ta flera argument! Det är bra:
+  vi ger bara `println` fyra argument av två olika datatyper här,
+  och 'det bara funkar'. `println` är kanon!
 
-## 35.2. En funktion med en returnvärde
+## 35.2. En funktion med ett returvärde
 
 Här har vi koden som saknas:
 
@@ -65,63 +65,63 @@ CoinSide flip_coin()
 }
 ```
 
-Raden `CoinSide flip_coin()` läser man som '`flip_coin` är ett funktion
-som behöver inga ingångsvärder (pga `()`)
-och ger returvärde av datatyp `CoinSide`'.
+Raden `CoinSide flip_coin()` läser man som '`flip_coin` är en funktion
+som inte behöver några indata (på grund av `()`)
+och som ger ett returvärde av datatypen `CoinSide`'.
 
-Rad `if (random(2) < 1.0)` läsas som 'om en slumpmässigt valt
-bråktal mellan noll och två är mindre än ett, ...'.
-I hälften av fall blir detta sant och ger funktionen en returvärd av krona.
-Om inte (också i hälften av fall),
-ger funktionen en returvärd av klave.
+Raden `if (random(2) < 1.0)` läses som 'om ett slumpmässigt valt
+decimaltal mellan noll och två är mindre än ett, ...'.
+I hälften av fallen blir det sant, och då ger funktionen returvärdet krona.
+Annars (också i hälften av fallen)
+ger funktionen returvärdet klave.
 
-Får koden att funkar. Stämmer den?
+Få koden att funka. Stämmer den?
 
 ### 35.2. Svar
 
-Ja, koden stämmer, även om sifforna är inte alltid exact samma.
-Det är på grund av slump.
-Man kan använda **statistik** för att beräkna om att mängerna
-är slump eller inte.
-I våran fall antar vi att datorn är ärligt.
+Ja, koden stämmer, även om talen inte alltid blir exakt lika.
+Det beror på slumpen.
+Man kan använda **statistik** för att räkna ut om skillnaderna
+beror på slumpen eller inte.
+I vårt fall antar vi att datorn är ärlig.
 
-Nu vi har skapat en funktion med en returvärde, kan vi kolla
-hur det ser ut i en cartoon utifrån:
+Nu när vi har skapat en funktion med ett returvärde kan vi titta på
+hur den ser ut i en teckning, utifrån:
 
 ![En funktion utifrån](flip_coin_function_outside.png)
 
-Utifrån är vår funktion bara en låda som producerar returvärder.
+Utifrån är vår funktion bara en låda som producerar returvärden.
 
-Här mår gubben inne i funktionen:
+Så här mår gubben inne i funktionen:
 
 ![En funktion inifrån](flip_coin_function_inside.png)
 
-Gubben inte kollar uppåt längre: det finns inga ingångsargument här.
-Gubben bara kasta ur saker till utgångshålen nere.
+Gubben tittar inte uppåt längre: det finns inga indataargument här.
+Gubben kastar bara ut saker genom utgångshålet längst ner.
 
-## 35.3. Varför koden är så långsamt
+## 35.3. Varför koden är så långsam
 
-Kör koden och räknas hör snabbt den går.
-Hur mycket mynt blir uppkastade verja sekund?
-Hur mycket beräkningar kann en dator göra?
-Vad gissar du att orsaka skillnaden?
+Kör koden och räkna ut hur snabbt den går.
+Hur många mynt kastas varje sekund?
+Hur många beräkningar kan en dator göra?
+Vad gissar du orsakar skillnaden?
 
 ### 35.3. Svar
 
-Du får några tusen mynta uppkastade varje minut.
-En dator kan göra milliarder beräkningar varje minut.
-Skillnaden är inte beräkningen:
-skillnaden är orsakad av `println`: att skriva ut värd är långsamt.
+Du får några tusen myntkast varje minut.
+En dator kan göra miljarder beräkningar varje minut.
+Skillnaden beror inte på beräkningen:
+skillnaden beror på `println`: att skriva ut värden är långsamt.
 
 ## 35.4. Att göra koden snabbare
 
-För att göra koden snabbare, ska vi skapar en nytt funktion, kallad
-`simulate_coin_flips`. Den har en ingångsargument kallad `n_coin_flips`,
-som bestämmer hör mycket mynt blir kastade. Funktionen har en `int`
-som returnvärde som innehåller hur ofta krona blev kastad.
+För att göra koden snabbare ska vi skapa en ny funktion som heter
+`flip_n_coins`. Den har ett indataargument som heter `n_coin_flips`,
+som bestämmer hur många mynt som kastas. Funktionen har en `int`
+som returvärde, som anger hur många gånger det blev krona.
 
-Skriv koden av `flip_n_coins`. Kanske du bor kolla upp igen
-hur man använder en `for` slinga.
+Skriv koden för `flip_n_coins`. Du kanske behöver kolla upp igen
+hur man använder en `for`-loop.
 
 ### 35.4. Svar
 
@@ -143,26 +143,26 @@ int flip_n_coins(final int n_coin_flips)
 ```
 
 - `int flip_n_coins(final int n_coin_flips)` läser man som:
-  '`flip_n_coins` är en funktion som behöver ingångsargumentet
-  `n_coin_flips` och har en `int` som returvärde, varav
-  `n_coin_flips` är en heltal som kan inte blir ändrat i funktionen'.
-- `int n_heads = 0` är för att skapa en **lokal** variabel som heter
-  `n_heads`, är en heltal och har startvärde noll.
-- Den `for (int i = 0; i != n_coin_flips; ++i)` är den mest
-  standard `for` slinga som finns. Dem läsas som: 'Räknar upp `i` från noll
-  till (och exclusive) `n_coin_flips`'. Den `!=` betyer 'är olika'.
+  '`flip_n_coins` är en funktion som behöver indataargumentet
+  `n_coin_flips` och har en `int` som returvärde, där
+  `n_coin_flips` är ett heltal som inte kan ändras i funktionen'.
+- `int n_heads = 0` skapar en **lokal** variabel som heter
+  `n_heads`, som är ett heltal och har startvärdet noll.
+- `for (int i = 0; i != n_coin_flips; ++i)` är den mest
+  vanliga `for`-loopen som finns. Den läses som: 'räkna upp `i` från noll
+  till (men inte med) `n_coin_flips`'. `!=` betyder 'är inte lika med'.
 
 ## 35.5. Slutuppgift
 
-Nu ska vi göra färdigt vår simulation av en slantsingling:
+Nu ska vi göra klart vår simulering av slantsingling:
 
-- Använder `flip_n_coins` bara en gång men kastar en miljon mynt
-- Visar hur ofta programmat fick krona och klave med `println` bara en gång
+- Använd `flip_n_coins` bara en gång, men kasta en miljon mynt
+- Visa hur många gånger programmet fick krona och klave, med `println` bara en gång
 
 
 ## 35.6. Bonus
 
-Om du vill ser om myntet är ärligt, här är statistik koden:
+Om du vill se om myntet är ärligt finns statistikkoden här:
 
 ```processing
 boolean is_coin_fair(final int n_heads, final int n_tails) {
@@ -198,5 +198,5 @@ float calculate_error(float normalized_z) {
 }
 ```
 
-Gjärna copy-paste detta :-)
+Kopiera och klistra gärna in den här :-)
 

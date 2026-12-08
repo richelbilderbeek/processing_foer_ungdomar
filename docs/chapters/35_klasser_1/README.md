@@ -1,11 +1,11 @@
 # 35. Klasser 1
 
-Klasser är ett sätt att bunta data.
-Under den här lektion skapar vi en sådant klass.
+Klasser är ett sätt att bunta ihop data.
+Under den här lektionen skapar vi en sådan klass.
 
-## 35.1. Att använder en `Position` klass
+## 35.1. Att använda en klass `Position`
 
-Sedan du har programmerat en bol som studsar snett, har du skrivit följande:
+När du programmerade en boll som studsar snett skrev du följande:
 
 ```processing
 float x = 160;
@@ -21,12 +21,12 @@ void draw()
 }
 ```
 
-Du har skapat två variabler, även om den här två variabler hör ihop:
-tillsammans är dem **positionen** av bollen.
+Du skapade två variabler, trots att de två variablerna hör ihop:
+tillsammans är de bollens **position**.
 
 \pagebreak
 
-Så kan vi uttrycka att en position har ett x och ett y koordinat:
+Så här kan vi uttrycka att en position har en x- och en y-koordinat:
 
 ```processing
 class Position
@@ -36,49 +36,49 @@ class Position
 };
 ```
 
-Ett klassnamn startar med ett stort bokstav (i den här fall en `P`).
-Klassen `Position` (läs den här på engelska, så 'på-sis-jön')
-har två **medlemsvariabler** kallad `x` ('ex') och `y` ('vaj').
-En klass alltid slutar med en semikolon (`;`).
+Ett klassnamn börjar med stor bokstav (i det här fallet ett `P`).
+Klassen `Position` (läs det här på engelska, alltså 'po-sisch-ön')
+har två **medlemsvariabler** som heter `x` ('ex') och `y` ('wye').
+En klass slutar alltid med ett semikolon (`;`).
 
-Man läser den här kod som: 'En `Position` **har** ett `x` och ett `y`'.
-Nyckelordet är 'har': en mening så här måste vara rimligt svenska/engelska.
-Till exempel, meningen 'en `Position` har en hastighet' är nonsens.
-Istället kan man säga 'en `Player` har en `Position` och en hastighet'.
+Man läser den här koden som: 'En `Position` **har** ett `x` och ett `y`'.
+Nyckelordet är 'har': en sådan mening måste vara rimlig på svenska/engelska.
+Till exempel är meningen 'en `Position` har en hastighet' nonsens.
+I stället kan man säga 'en `Player` har en `Position` och en hastighet'.
 
 \pagebreak
 
-Nu kan vi skapar en variable som heter `ball_position` så här:
+Nu kan vi skapa en variabel som heter `ball_position`, så här:
 
 ```processing
 Position ball_position; 
 ```
 
-Igen, namnet av en klass börjar med ett stort bokstav, namn av ett
-variabel med ett lite bokstav.
+Återigen: namnet på en klass börjar med stor bokstav, namnet på en
+variabel med liten bokstav.
 
-Inte glöm att initialisera detta i `setup` funktionen, så här:
+Glöm inte att initialisera den i funktionen `setup`, så här:
 
 ```processing
 ball_position = new Position();
 ```
 
-För att skriva x-värdet av positionen, gör man:
+För att skriva till positionens x-värde gör man så här:
 
 ```processing
 ball_position.x = 160;
 ```
 
-Den period (`.`) läser man som 'av', i den här fall:
-'(över)skriv `x`-värdet av `ball_position` med `160`'
+Punkten (`.`) läser man som 'i', i det här fallet:
+'(över)skriv `x`-värdet i `ball_position` med `160`'
 
-Att läsa x-värdet av position går identiskt:
+Att läsa positionens x-värde går till på samma sätt:
 
 ```processing
 ellipse(ball_position.x, 100, 10, 10);
 ```
 
-Får den hela koden att funkar med en `Position` klass.
+Få hela koden att funka med en klass `Position`.
 
 \pagebreak
 
@@ -109,9 +109,9 @@ void draw()
 
 \pagebreak
 
-## 35.2. En kontructor som saknas
+## 35.2. En konstruktor som saknas
 
-I koden finns något som är lite mycket skrivning:
+I koden finns något som kräver lite väl mycket skrivande:
 
 ```processing
 ball_position = new Position();
@@ -125,23 +125,23 @@ ball_position.y = 100;
 ball_position = new Position(160, 100);
 ```
 
-Vilket felmeldning får du?
+Vilket felmeddelande får du?
 
 \pagebreak
 
 ### 35.2. Svar
 
-Du får felmeldningen likadant:
+Du får ett felmeddelande som liknar det här:
 
 ```processing
 The constructor sketch_260806a.Position(int, int) is undefined
 ```
 
-Processing frågar oss snäll (som vanligt) att skriva en konstruktor.
+Processing ber oss snällt (som vanligt) att skriva en konstruktor.
 
 ## 35.3. Att skriva en konstruktor
 
-Ändra koden av `Position` till den här:
+Ändra koden för `Position` till den här:
 
 ```processing
 class Position
@@ -157,15 +157,15 @@ class Position
 
 \pagebreak
 
-Vi har just skapat en så-kallade 'constructor'. Detta är ett engelskt
-ord för svenskt 'konstruktor', som betyder 'detta som skapar'.
-Man säger 'med den konstruktor av `Position` kan du skapa en `Position`'
+Vi har just skapat en så kallad 'constructor'. Det är det engelska
+ordet för 'konstruktor', som betyder 'det som skapar'.
+Man säger 'med konstruktorn för `Position` kan du skapa en `Position`'.
 
-Den här konstruktor har två **argument**: `any_x` och `any_y`.
-Man kann inte kalla dem `x` och `y`, för att i nästa två rader blir
-Processing förvirrad (`x = x;` är väl lite konsigt).
+Den här konstruktorn har två **argument**: `any_x` och `any_y`.
+Man kan inte kalla dem `x` och `y`, för då blir Processing förvirrat
+på de två följande raderna (`x = x;` är väl lite konstigt).
 I en konstruktor läser man `x = any_x;` som: 'sätt **medlemsvariabeln** `x`
-till värdet av `any_x`.
+till värdet av `any_x`'.
 
 Lägg till konstruktorn i din kod.
 
@@ -204,40 +204,40 @@ Det är vanligt att en klass har sin egen fil.
 
 \pagebreak
 
-Klicka på 'New tab'.
+Klicka på 'New Tab'.
 
-![Klicka på 'New tab'](click_new_tab.png)
+![Klicka på 'New Tab'](click_new_tab.png)
 
 \pagebreak
 
-Ger ett namn för din nya fil, i den här fall `position` (med lite
+Ge din nya fil ett namn, i det här fallet `position` (med liten
 bokstav).
 
-![Ger ett namn för din nya fil](new_name_for_file.png)
+![Ge din nya fil ett namn](new_name_for_file.png)
 
-Du har nu skapad en fil kallad `position.pde`.
-
-\pagebreak
-
-Du kann ser att `position.pde` är kallad sådant i en filutforskare:
-
-![`position.pde` är kallad sådant](position_pde_in_file_explorer.png )
+Du har nu skapat en fil som heter `position.pde`.
 
 \pagebreak
 
-Processing visar att `position.pde` är ännu tomt.
+Du kan se att filen heter `position.pde` i en filutforskare:
 
-![Filen `position.pde` är ännu tomt](position_pde_created.png)
+![Filen heter `position.pde`](position_pde_in_file_explorer.png )
 
 \pagebreak
 
-Flytta koden av klassen `Position` hit.
+Processing visar att `position.pde` ännu är tom.
 
-![Flytta koden av klassen `Position` hit](paste_code_in_position_pde.png)
+![Filen `position.pde` är ännu tom](position_pde_created.png)
+
+\pagebreak
+
+Flytta koden för klassen `Position` hit.
+
+![Flytta koden för klassen `Position` hit](paste_code_in_position_pde.png)
 
 Nu kan du köra koden som vanligt.
 
-Flytta koden av klassen `Position` till sin egen fil.
+Flytta koden för klassen `Position` till en egen fil.
 
 \pagebreak
 
@@ -259,7 +259,7 @@ class Position
 
 \pagebreak
 
-I den huvud tab stannar kvar den här kod:
+I huvudfliken finns den här koden kvar:
 
 ```processing
 Position ball_position; 
@@ -280,7 +280,7 @@ void draw()
 
 ## 35.5 Slutuppgift
 
-Här har vi koden av en boll som studsar horisontellt:
+Här har vi koden för en boll som studsar horisontellt:
 
 
 ```processing
@@ -307,11 +307,11 @@ void draw()
 }
 ```
 
-Använder en klass för positionen kallad `Position`. En position
-har en x-koordinat kallad `x`'. Klassen är i en fil kallad `position.pde`.
+Använd en klass för positionen som heter `Position`. En position
+har en x-koordinat som heter `x`. Klassen ligger i en fil som heter `position.pde`.
 
-Använder en klass för hastigheten kallad `Velocity`. En hastighet
-har en ändring i x-riktningen kallad `dx`, läsas som (svenska) 'di-ex',
-eller (engelska) 'delta `x`'. Klassen är i en fil kallad `velocity.pde`.
+Använd en klass för hastigheten som heter `Velocity`. En hastighet
+har en förändring i x-led som heter `dx`, och som läses (på svenska) 'de-ex'
+eller (på engelska) 'delta `x`'. Klassen ligger i en fil som heter `velocity.pde`.
 
-Får koden att funkar med dina klass.
+Få koden att funka med dina klasser.

@@ -1,6 +1,6 @@
-# Sinus och cosinus 4: skjutning
+# Sinus och cosinus 4: skjuta
 
-Under den här lektionen ska vi använda en sinus och cosinus för att skjuta en kula
+Under den här lektionen ska vi använda sinus och cosinus för att skjuta en kula.
 
 ![Xybots](Xybots.jpg)
 
@@ -8,7 +8,7 @@ Under den här lektionen ska vi använda en sinus och cosinus för att skjuta en
 
 ## Sinus och cosinus 4: uppgift 1
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 float vinkel_kanon = 0;
@@ -39,13 +39,13 @@ Vad ser du?
 
 ![Sinus och cosinus 4: lösning 1](sinus_och_cosinus_4_1.png)
 
-Du ser en cirkel i mitten, med en kanon
+Du ser en cirkel i mitten, med en kanon.
 
 \pagebreak
 
 ## Sinus och cosinus 4: uppgift 2
 
-* Få kanonen att rotera genom att göra `vinkel_kanon` mer och mer `0.1`
+* Få kanonen att rotera genom att öka `vinkel_kanon` med `0.1` hela tiden
 
 ![Sinus och cosinus 4: uppgift 2](sinus_och_cosinus_4_2.png)
 
@@ -81,7 +81,7 @@ void draw()
 
 * Se till att `vinkel_kanon` blir noll när du trycker på mellanslagstangenten
 
-Dricks:
+Tips:
 
 ```processing
 if (keyPressed)
@@ -133,9 +133,9 @@ void draw()
 
 ## Sinus och cosinus 4: uppgift 4
 
-* Gör variablerna `x_kula` och `y_kula` högst upp
-* Ställ in de initiala värdena för `x_kula` och `y_kula` till noll
-* Rita en kula med mitten `(x_kula, y_kula)` med en cirkel som är 5 pixlar bred och hög
+* Skapa variablerna `x_kula` och `y_kula` högst upp
+* Sätt startvärdena för `x_kula` och `y_kula` till noll
+* Rita en kula med mittpunkten `(x_kula, y_kula)`, som en cirkel som är 5 pixlar bred och hög
 
 ![Sinus och cosinus 4: uppgift 4](sinus_och_cosinus_4_4.png)
 
@@ -180,9 +180,9 @@ void draw()
 ## Sinus och cosinus 4: uppgift 5
 
 * Om du trycker på mellanslagstangenten så ...
-    * får `x_kula` värdet av `x_kanon`
-    * får `y_kula` värdet för `y_kanon`
-    * kanonen bara fortsätter snurra
+    * får `x_kula` värdet på `x_kanon`
+    * får `y_kula` värdet på `y_kanon`
+    * fortsätter kanonen bara att snurra
 
 ![Sinus och cosinus 4: uppgift 5](sinus_och_cosinus_4_5.png)
 
@@ -227,10 +227,10 @@ void draw()
 
 ## Sinus och cosinus 4: uppgift 6
 
-* Skapa en ny variabel ovanför `setup-funktionen` med namnet `vinkel_kula`
+* Skapa en ny variabel ovanför funktionen `setup` med namnet `vinkel_kula`
 * Ge `vinkel_kula` startvärdet noll
-* Låt `x_kula` bli mer och mer med cosinus av `vinkel_kula`
-* Låt `y_kula` bli *mindre* med sinus för `vinkel_kula`
+* Låt `x_kula` öka med cosinus av `vinkel_kula`
+* Låt `y_kula` *minska* med sinus av `vinkel_kula`
 
 ![Sinus och cosinus 4: uppgift 6](sinus_och_cosinus_4_6.png)
 
@@ -280,8 +280,8 @@ void draw()
 
 Nu avslutar vi spelet:
 
-* Se till att kulan inte är synlig i början (tips: ställ in `y_kula` på minus hundra)
-* Om du trycker på blanksteg, ställ in `vinkel_kula` lika med `vinkel_kanon`
+* Se till att kulan inte syns i början (tips: sätt `y_kula` till minus hundra)
+* När du trycker på mellanslag, sätt `vinkel_kula` lika med `vinkel_kanon`
 
 ![Sinus och cosinus 4: Slutuppgift](sinus_och_cosinus_4_slutuppgift.png)
 

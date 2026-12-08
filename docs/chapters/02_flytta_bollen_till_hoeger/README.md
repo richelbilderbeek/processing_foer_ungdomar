@@ -51,7 +51,7 @@ Fönstret är nu `250` pixlar brett. Nu ska du göra det `300` pixlar brett.
 
 ### 2.2. Svar
 
-Det står `250` i koden på ett ställe. Bara ändra detta till `300`:
+Det står `250` i koden på ett ställe. Ändra det bara till `300`:
 
 ```processing
 float x = 60;
@@ -87,7 +87,7 @@ Nu ska du göra bollen rund: `40` pixlar bred och `40` pixlar hög.
 
 ### 2.3. Svar
 
-`ellips (x, 50, 40, 30);` ritar ut bollen.
+`ellipse(x, 50, 40, 30);` ritar ut bollen.
 `40, 30` gör bollen äggformad.
 Att ändra koden till `40, 40` gör bollen rund.
 
@@ -108,7 +108,7 @@ void draw()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :----------------------:|:--------------------------------------:
-`ellips (x, 50,40,30);` | 'Kära dator, rita ut en oval som ligger `x` pixlar till höger och `50` pixlar nedåt, och är `40` pixlar bred och `30` pixlar hög.'
+`ellipse(x, 50, 40, 30);` | 'Kära dator, rita ut en oval som ligger `x` pixlar till höger och `50` pixlar nedåt, och är `40` pixlar bred och `30` pixlar hög.'
 
 \pagebreak
 
@@ -117,13 +117,13 @@ void draw()
 ![Låt bollen åka åt höger: uppgift 3](boll_till_hoeger_3.png)
 
 Bollen rör sig nu åt höger med en hastighet på `1` pixel i taget.
-Låt bollen röra sig till höger dubbelt så snabbt
+Låt bollen röra sig till höger dubbelt så snabbt.
 
 \pagebreak
 
 ### 2.4. Svar
 
-`x = x + 1;` flyttar bollen 1 pixel. Ändra detta till `x = x + 2;`.
+`x = x + 1;` flyttar bollen 1 pixel. Ändra det till `x = x + 2;`.
 Koden blir då:
 
 ```processing
@@ -162,7 +162,7 @@ Kan du få cirkeln att ritas ut `0` pixlar till höger?
 ### 2.5. Svar
 
 `float x = 60;` bestämmer mitten på bollen.
-Ändra detta till `float x = 0;`.
+Ändra det till `float x = 0;`.
 Koden blir då:
 
 ```processing
@@ -182,7 +182,7 @@ void draw()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :------------------:|:--------------------------------:
-`void setup() {}` | 'Kära dator, gör vad som helst inom måsvingarna.'
+`void setup() {}` | 'Kära dator, gör det som står inom måsvingarna en gång, i början av programmet.'
 
 \pagebreak
 
@@ -221,7 +221,7 @@ void draw()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :------------------:|:--------------------------------:
-`void draw() {}` | 'Kära dator, gör vad som helst inom måsvingarna hela tiden.'
+`void draw() {}` | 'Kära dator, gör det som står inom måsvingarna hela tiden.'
 
 \pagebreak
 
@@ -234,18 +234,18 @@ float x = 50;
 ```
 
 I klartext betyder det: "Kära dator,
-kom ihåg talet `x` med ett startvärde på `50`.".
+kom ihåg talet `x` med startvärdet `50`."
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------------:|:--------------------------------:
-`float x = 50;` | 'Kära dator, kom ihåg talet `x` med ett startvärde på `50`.'
+`float x = 50;` | 'Kära dator, kom ihåg talet `x` med startvärdet `50`.'
 
 En variabel är en plats i datorminnet med ett namn.
-Datorn kan använda det namnet för att avgöra var i minnet den ska leta.
+Datorn kan använda namnet för att veta var i minnet den ska leta.
   
-Variabler som tillhör dig (och nästan varje människa) är: namn, ålder,
-födelsedatum, adress, telefonnummer, epostadress och mycket mer.
-Om någon frågar dig om din ålder vet du vilket nummer du ska svara.
+Variabler som hör till dig (och nästan alla människor) är: namn, ålder,
+födelsedatum, adress, telefonnummer, e-postadress och mycket mer.
+Om någon frågar dig om din ålder vet du vilket tal du ska svara.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------------:|:--------------------------------:
@@ -262,10 +262,10 @@ float x = 50;
 
 Ordet `x` är namnet på en variabel.
 I det här fallet beskriver den hur långt till höger cirkeln är.
-Ordet `float` betyder att `x` är ett (decimal) tal.
+Ordet `float` betyder att `x` är ett decimaltal.
 Symbolen `=` betyder 'ska nu vara'.
-Talet `50` är det startvärdet.
-Semikolon (`;`) anger slutet på en mening (som punkten i en svensk text).
+Talet `50` är startvärdet.
+Semikolonet (`;`) anger slutet på en mening (som punkten i en svensk text).
 
 ![Förklaring av `float x = 50;`](boll_till_hoeger_variabel.png)
 
@@ -287,7 +287,7 @@ men vi kommer också att få en boll att åka nedåt!
 - Ändra namnet på variabeln `x` till `y`
 - Rita ut en boll högst upp på skärmen
 - Bollen måste vara `150` pixlar till höger
-- Bollen måste åka ner i en rak linje. Tips: bollen är nu 50 pixlar nere
+- Bollen måste åka ner i en rak linje. Tips: bollen är nu 50 pixlar nedanför överkanten
 
 \pagebreak
 
@@ -314,7 +314,7 @@ void draw()
 
 ![Låt bollen åka åt höger: uppgift 7](boll_till_hoeger_7.png)
 
-Nu ska vi få bollen att röra sig snabbare och uppåt
+Nu ska vi få bollen att röra sig snabbare och uppåt:
 
 - Rita ut en boll längst ner på skärmen
 - Bollen måste åka uppåt i en rak linje

@@ -1,11 +1,11 @@
 # 41. ArrayList
 
-Före vi ska skapar våra egna klasser, ska vi ser hur man använder den.
+Innan vi skapar våra egna klasser ska vi se hur man använder en.
 
-## 41.1. Ett programm
+## 41.1. Ett program
 
-Vi ska använda en av den nyttigaste klasser som finns: `ArrayList`.
-För att demonstrera sin nytta, använder vi det här programmet:
+Vi ska använda en av de mest användbara klasserna som finns: `ArrayList`.
+För att visa hur användbar den är använder vi det här programmet:
 
 ```processing
 float[] xs;
@@ -30,94 +30,94 @@ void draw()
 }
 ```
 
-Vad gör programmet? Vad hette tekniken igen för att använder mycket värder?
+Vad gör programmet? Vad hette tekniken för att använda många värden nu igen?
 
 ### 41.1. Svar
 
-Den visar tre bollar som åker slumpmässigt till vänster eller höger.
+Det visar tre bollar som åker slumpmässigt åt vänster eller höger.
 Tekniken är att använda en array.
 
 ## 41.2. Saker att förbättra
 
 Det finns några saker att förbättra.
 
-Den första sak som kan blir förbättrad har att göra
-med hur mycket ändringar är nödvändigt för att ändra mängd av bollar.
+Det första som kan förbättras har att göra
+med hur många ändringar som behövs för att ändra antalet bollar.
 
-På hur mycket ställe måste du nu skriva hur mycket bollar det finns?
-Hur ofta vore bäst?
+På hur många ställen måste du just nu skriva hur många bollar det finns?
+Hur många ställen vore bäst?
 
 ### 41.2. Svar
 
-Det finns nu tre ställe var man skriver ner hur mycket bollar som finns.
-Bäst är att det bara finns en.
+Det finns nu tre ställen där man skriver hur många bollar det finns.
+Det bästa är att det bara finns ett.
 
 ## 41.3. En `ArrayList`
 
-I din webbläsare, sök på 'Processing ArrayList'.
+Sök på 'Processing ArrayList' i din webbläsare.
 
-![I din webbläsare, sök på 'Processing ArrayList'](search_arraylist.png)
+![Sök på 'Processing ArrayList' i din webbläsare](search_arraylist.png)
 
-Antagligen din första fynd är redan den Processing 'Reference Guide'
+Antagligen är din första träff redan Processings 'Reference Guide'
 på [`https://processing.org/reference/ArrayList.html`](https://processing.org/reference/ArrayList.html).
 
-![Den Processing `ArrayList` referens](arraylist_reference.png)
+![Processings referenssida för `ArrayList`](arraylist_reference.png)
 
-Läs den första paragraf av 'Description'. I dina ord, vad är en `ArrayList`?
+Läs första stycket under 'Description'. Vad är en `ArrayList`, med dina egna ord?
 
 ### 41.3. Svar
 
-En `ArrayList` är en klass som kan behålla noll, en, eller fler saker,
-till exempel `float`s.
+En `ArrayList` är en klass som kan innehålla noll, en eller flera saker,
+till exempel `float`-värden.
 
-Dokumentation säger att vi kan använda `FloatList`,
-och vi gör så.
+Dokumentationen säger att vi kan använda `FloatList`,
+och det gör vi.
 
 ## 41.4. En `FloatList`
 
-I din webbläsare, sök på 'Processing FloatList'
-och hittar en likadant sida.
+Sök på 'Processing FloatList' i din webbläsare
+och hitta en liknande sida.
 
-Läs den text i 'Description'. I dina ord, vad är en `FloatList`?
+Läs texten under 'Description'. Vad är en `FloatList`, med dina egna ord?
 
 ### 41.4. Svar
 
-En `FloatList` är en klass som kan behålla noll, en, eller fler `float`s.
+En `FloatList` är en klass som kan innehålla noll, en eller flera `float`-värden.
 
 ## 41.5. Att skapa en `FloatList`
 
-För att använda en `FloatList` måste vi ändra den här rad:
+För att använda en `FloatList` måste vi ändra den här raden:
 
 ```processing
 float[] xs;
 ```
 
-Den här rad måste blir så här:
+Den här raden måste bli så här:
 
 ```processing
 FloatList xs;
 ```
 
-För att skapa en `FloatList` in minnet av datorn,
-måste vi ändra den här rad också:
+För att skapa en `FloatList` i datorns minne
+måste vi också ändra den här raden:
 
 ```processing
 xs = new float[10];
 ```
 
-Den här rad blir:
+Den här raden blir:
 
 ```processing
 xs = new FloatList();
 ```
 
-Här tappar vi bort den storlek av arrayen: vi bestämma detta senare.
+Här tappar vi bort arrayens storlek: den bestämmer vi senare.
 
-Vad du har gjort är att du har användt den 'constructor'
-av en `FloatList`. En 'constructor' är den funktion som är kallad
-när du skapar ett nytt -i den här fall- `FloatList`.
+Det du har gjort är att du har använt `FloatList`ens
+'constructor'. En 'constructor' är den funktion som anropas
+när du skapar en ny -- i det här fallet -- `FloatList`.
 
-För att fylla `FloatList`en med värder ändrar vi `for`-loopen till:
+För att fylla `FloatList`en med värden ändrar vi `for`-loopen till:
 
 ```processing
 for (int i=0; i<10; ++i)
@@ -126,14 +126,14 @@ for (int i=0; i<10; ++i)
 }
 ```
 
-Det är något nytt: vi lägger tio gånger en värde till: 'append' betyder
-'att lägga till'. Vi kan **ändra storleken** av en `ArrayList`!
+Det här är nytt: vi lägger till ett värde tio gånger. 'append' betyder
+'lägga till'. Vi kan **ändra storleken** på en `ArrayList`!
 
-Nästa: en `FloatList` har båda så-kallade 'getters' och 'setters':
-med en 'getter' kan du läsa vad är inne i `FloatList`en,
-med en 'setter' kan du skriva vad är inuti en `FloatList`.
+Nästa sak: en `FloatList` har både så kallade 'getters' och 'setters':
+med en 'getter' kan du läsa det som finns i `FloatList`en,
+med en 'setter' kan du skriva till en `FloatList`.
 
-Om vi int användde `append`, vore en bra exampel av en 'setter':
+Om vi inte hade använt `append` hade det här varit ett bra exempel på en 'setter':
 
 ```processing
 xs[i] = 160;
@@ -145,11 +145,11 @@ blir:
 xs.set(i, 160);
 ```
 
-Kolla på den period (`.`). Vi kan läser det som 'av'.
-I den här fall kann vi säger 'Av `xs`, skriver på `i`:e plats
-värdet `160`'.
+Titta på punkten (`.`). Vi kan läsa den som 'i'.
+I det här fallet kan vi säga 'I `xs`, skriv värdet `160` på
+den `i`:e platsen'.
 
-Koden också har en 'getter':
+Koden har också en 'getter':
 
 ```processing
 ellipse(xs[i], height / 2, 10, 10);
@@ -161,7 +161,7 @@ Den blir:
 ellipse(xs.get(i), height / 2, 10, 10);
 ```
 
-Vi kan läser `xs.get(i)` som 'Av `xs`, läs värdet på den `i`:e plats'.
+Vi kan läsa `xs.get(i)` som 'I `xs`, läs värdet på den `i`:e platsen'.
 
 Till sist finns det en rad kvar som inte funkar än:
 
@@ -169,12 +169,12 @@ Till sist finns det en rad kvar som inte funkar än:
 xs[i] += random(-1,1);
 ```
 
-Andra raden så att den funkar. Tips: den här rad ska har båda
+Ändra raden så att den funkar. Tips: den här raden ska ha både
 en `get` och en `set`.
 
 \pagebreak
 
-## 41.5. Svar
+### 41.5. Svar
 
 Raden blir så här:
 
@@ -185,23 +185,23 @@ xs.set(i, xs.get(i) + random(-1,1));
 ## 41.6. Men nu klokare
 
 Vi har sagt att det är bättre att bara skriva på ett ställe
-hur mycket bollar det finns.
+hur många bollar det finns.
 
-I början av programmet skriver vi detta redan, med den här rad:
+I början av programmet skriver vi det redan, med den här raden:
 
 ```processing
 xs = new FloatList(10);
 ```
 
-Efter detta behöver vi inte längre skriva den `10` längre.
-Istället finns en 'getter' till i `xs`, kallad `size`,
-som ger värdet hur stor `xs` är. Du kann använder den så här:
+Efter det behöver vi inte skriva `10` igen.
+I stället finns det en till 'getter' i `xs`, som heter `size`,
+som ger värdet för hur stor `xs` är. Du kan använda den så här:
 
 ```processing
 xs.size()
 ```
 
-Ändra koden för att använda `size` istället av den hårtkodade `10`.
+Ändra koden så att den använder `size` i stället för den hårdkodade `10`.
 
 ### 41.6. Svar
 
@@ -220,6 +220,6 @@ for (int i=0; i<xs.size(); ++i)
 ## 41.7. Slutuppgift
 
 Ändra koden så att den börjar med ingen eller en boll.
-Långsamt skull antalet av bollar ökar.
-Andvänder ditt eget förnuft för att göra ökningen långsamt nog.
+Antalet bollar ska sakta öka.
+Använd ditt eget omdöme för att göra ökningen tillräckligt långsam.
 

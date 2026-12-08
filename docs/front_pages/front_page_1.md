@@ -3,7 +3,7 @@
 
 ![Bok 1](front_page_1.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|---
 1  |Ett vackert program
 2  |Låt bollen åka åt höger

@@ -6,7 +6,7 @@ Under den här lektionen ska vi lära oss hur man mäter om två fyrkanter krock
 
 ## 32.1. En krock som inte funkar helt ännu
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 float x1 = 150;
@@ -43,16 +43,16 @@ Vad ser du?
 
 ### 32.1. Svar
 
-Två rutor. En fyrkant följer musen.
-Ibland när den rörliga fyrkanten vidrör den stationära blir den röd.
+Två fyrkanter. Den ena fyrkanten följer musen.
+Ibland, när den rörliga fyrkanten nuddar den stillastående, blir den röd.
 
-![Ibland blir den stationära fyrkanten röd](fyrkanter_krockar_1.png)
+![Ibland blir den stillastående fyrkanten röd](fyrkanter_krockar_1.png)
 
 \pagebreak
 
 ## 32.2. En lite bättre krock
 
-Ändra `if` satsen till:
+Ändra `if`-satsen till:
 
 ```processing
 if (x2 + w2 > x1 && x2 + w2 < x1 + w1)
@@ -64,9 +64,9 @@ Vad ser du?
 
 ### 32.2. Svar
 
-Rutorna krockar nu horisontellt.
+Fyrkanterna krockar nu horisontellt.
 
-![Rutorna krockar nu horisontellt](fyrkanter_krockar_2.png)
+![Fyrkanterna krockar nu horisontellt](fyrkanter_krockar_2.png)
 
 ```processing
 // ...
@@ -92,7 +92,7 @@ void draw()
 
 ## 32.3. En bättre krock
 
-Ändra nuvarande `if` satsen till:
+Ändra den nuvarande `if`-satsen till:
 
 ```processing
 if (x2 + w2 > x1 && x2 < x1 + w1 && y2 + h2 > y1)
@@ -104,12 +104,12 @@ Vad ser du?
 
 ### 32.3. Svar
 
-Rutorna krockar just nu förutom på toppen.
+Fyrkanterna krockar nu, utom vid överkanten.
 
-![Rutorna krockar förutom på toppen](fyrkanter_krockar_3.png)
+![Fyrkanterna krockar, utom vid överkanten](fyrkanter_krockar_3.png)
 
 ## 32.4. Slutuppgift
 
-Gör `if` satsen ännu längre så att rutorna krockar.
+Gör `if`-satsen ännu längre så att fyrkanterna krockar på rätt sätt.
 
-![Rutorna krockar](fyrkanter_krockar_slutuppgift.png)
+![Fyrkanterna krockar](fyrkanter_krockar_slutuppgift.png)

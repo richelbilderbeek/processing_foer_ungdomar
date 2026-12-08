@@ -1,7 +1,7 @@
 # 15. Arrayer 1
 
 Med arrayer kan du få datorn att komma ihåg många värden:
-koordinaterna för kulor, meteoriter, fiender.
+koordinaterna för kulor, meteoriter och fiender.
 
 ![Galaga är ett känt spel med många fiender och kulor](Galaga.png)
 
@@ -36,7 +36,7 @@ void draw()
 
 En boll som åker åt höger i all evighet!
 
-![Arrays 1: lösning 1](Arrays1_1.png)
+![Arrayer 1: lösning 1](Arrays1_1.png)
 
 \pagebreak
 
@@ -44,7 +44,7 @@ En boll som åker åt höger i all evighet!
 
 Se till att lägga till en andra boll.
 
-![Två bollar går rätt för alltid](Arrays1_tva_bollar.png)
+![Två bollar åker åt höger i all evighet](Arrays1_tva_bollar.png)
 
 ![Solglasögon](EmojiSunglasses.png) | Tips: ändra namnet `x` till `x1`.
 :-----------------:|:-----------------------------:
@@ -82,7 +82,7 @@ void draw()
 }
 ```
 
-![Solglasögon](EmojiSunglasses.png) | Detta var sju rader extraarbete
+![Solglasögon](EmojiSunglasses.png) | Det var sju rader extra arbete
 :-----------------:|:-----------------------------:
 
 \pagebreak
@@ -91,7 +91,7 @@ void draw()
 
 Lägg till en tredje boll.
 
-![Arrays 1: command 3](Arrays1_tre_bollar.png)
+![Arrayer 1: uppgift 3](Arrays1_tre_bollar.png)
 
 \pagebreak
 
@@ -130,7 +130,7 @@ void draw()
 }
 ```
 
-![Solglasögon](EmojiSunglasses.png) | Detta var ytterligare sju rader extraarbete
+![Solglasögon](EmojiSunglasses.png) | Det var ytterligare sju rader extra arbete
 :-----------------:|:-----------------------------:
 
 ![Bowtie](EmojiBowtie.png) | Det här kan göras smartare, med arrayer!
@@ -143,15 +143,15 @@ void draw()
 En array är som ett skåp med lådor.
 
 
-Varje låda har ett nummer utanpå och varje låda kan innehålla ett nummer inuti.
+Varje låda har ett nummer utanpå, och varje låda kan innehålla ett tal.
 
-![Skåp med låda](array_hemliga_nummer.jpg)
+![Skåp med lådor](array_hemliga_nummer.jpg)
 
 ![Solglasögon](EmojiSunglasses.png) | Den första platsen (lådan) i en array har alltid numret `0`
 :-----------------:|:-----------------------------:
 
-Här ser du lådans nummer och det nummer som finns inuti den:
-Låda nummer `0` har nummer `42` inuti sig.
+Här ser du lådornas nummer och talen som finns i dem:
+Låda nummer `0` innehåller talet `42`.
 
 ![Skåp med numrerade lådor](array_hemliga_nummer_0.jpg)
 
@@ -163,23 +163,22 @@ Låda nummer `0` har nummer `42` inuti sig.
 
 ## Arrayer 1: arbeta med en array
 
-Anta att vi vill skapa en array av bråktal (`float`s) som kallas `hemliga_nummer`,
-då måste vi skriva följande ovanför `setup`:
+Anta att vi vill skapa en array av decimaltal (`float`) som heter `hemliga_nummer`.
+Då måste vi skriva följande ovanför `setup`:
 
 ```processing
 float[] hemliga_nummer;
 ```
 
-Med denna rad skapar du en array som heter `hemliga_nummer`. Hakparentesen bakom `float` betyder att det är en array.
+Med den här raden skapar du en array som heter `hemliga_nummer`. Hakparenteserna efter `float` betyder att det är en array.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`float[] hemliga_nummer`|'Kära dator, kom ihåg många bråktal i en array som kallas `hemliga_nummer`'
+`float[] hemliga_nummer`|'Kära dator, kom ihåg många decimaltal i en array som heter `hemliga_nummer`'
 
 
-Det har ännu inte bestämts *hur många* bråktal det är.
-Ofta används "setup"-funktionen för att bestämma hur många nummer som ska kommas ihåg:
-processing
+Det är ännu inte bestämt *hur många* decimaltal det är.
+Ofta används funktionen `setup` för att bestämma hur många tal som ska kommas ihåg:
 
 ```processing
 hemliga_nummer = new float[1];
@@ -190,36 +189,36 @@ Det här betyder att arrayen `hemliga_nummer` innehåller 1 plats.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`hemliga_nummer = new float[1]`|'Kära dator, låt `hemliga_nummer` innehålla 1 låda`'
+`hemliga_nummer = new float[1]`|'Kära dator, låt `hemliga_nummer` innehålla 1 låda'
 
 
 \pagebreak
 
-För att att göra en exakt kopia av skåpet med lådorna kan du använda följande kod:
+För att lägga något i en låda kan du använda följande kod:
 
 ```processing
 hemliga_nummer[0] = 42;
 ```
 
-Detta sparar siffran 42 på första plats i arrayen, dvs platsen med numret 0.
+Det här sparar talet 42 på den första platsen i arrayen, dvs. platsen med numret 0.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`hemliga_nummer[0] = 42`|'Kära dator, spara siffran `42` på första platsen i arrayen `hemliga_nummer`'
+`hemliga_nummer[0] = 42`|'Kära dator, spara talet `42` på den första platsen i arrayen `hemliga_nummer`'
 
-Du kan också läsa värdet i lådorna:
+Du kan också läsa av värdet i lådorna:
 
 ```processing
 float x = hemliga_nummer[0];
 ```
 
-Med detta läser du den första platsen (lådan med index noll) och sparar den i variabeln `x`.
+Med det här läser du av den första platsen (lådan med index noll) och sparar värdet i variabeln `x`.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
 `float x = hemliga_nummer[0]`|'Kära dator, se vad som finns i lådan med index noll och kom ihåg det som `x`'
 
-Tillsammans får du detta program:
+Tillsammans blir det det här programmet:
 
 ```processing
 float[] hemliga_nummer;
@@ -238,7 +237,7 @@ void draw()
 }
 ```
 
-Den här programmeringskoden ser inte särskilt trevlig ut med alla hakparenteser. Den är tänkt att visa dig hur du skapar, fyller i och läser arrayer.
+Den här koden ser inte särskilt snygg ut med alla hakparenteser. Den är tänkt att visa dig hur du skapar, fyller och läser av arrayer.
 
 \pagebreak
 
@@ -287,7 +286,7 @@ void draw()
 
 Hej, samma som förut!
 
-![Arrays 1: lösning 4](Arrays1_tre_bollar.png)
+![Arrayer 1: lösning 4](Arrays1_tre_bollar.png)
 
 \pagebreak
 
@@ -333,7 +332,7 @@ Hej, samma som förut!
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`for (int i=0; i<3; ++i) {}`|'Kära dator, gör vad som står mellan måsvingarna med värden på `i` från `0` till mindre än `3` i steg om `1`'
+`for (int i=0; i<3; ++i) {}`|'Kära dator, gör det som står inom måsvingarna med värden på `i` från `0` till mindre än `3`, i steg om `1`'
 
 ![Dator](EmojiComputer.png) | Jag är en dum dator
 :-----------------:|:-----------------------------:
@@ -343,7 +342,7 @@ Hej, samma som förut!
 
 ![Dator](EmojiComputer.png) | Jag är en smart dator
 :-----------------|:-------------------------------------
-.|`för (int i=0; i<3; ++i)`.
+.|`for (int i=0; i<3; ++i)`.
 .|`{`
 .| `xs[i] = i * 100;`
 .|`}`
@@ -352,7 +351,7 @@ Hej, samma som förut!
 
 ## Arrayer 1: Uppgift 6
 
-![Arrays 1: command 6](Arrays1_fyra_bollar.png)
+![Arrayer 1: uppgift 6](Arrays1_fyra_bollar.png)
 
 Lägg nu till en fjärde boll.
 
@@ -395,9 +394,9 @@ void draw()
 
 ## Arrayer 1: Uppgift 7
 
-Gör nu programmet i helskärm. När bollarna lämnar skärmen i högerkanten får du dem att dyka upp igen i vänsterkanten. Använd `width` för detta.
+Kör nu programmet i helskärm. När bollarna lämnar skärmen i högerkanten ska de dyka upp igen i vänsterkanten. Använd `width` för det.
 
-![Arrays 1: command 7](Arrays1_7.png)
+![Arrayer 1: uppgift 7](Arrays1_7.png)
 
 \pagebreak
 
@@ -434,7 +433,7 @@ void draw()
 
 ## Arrayer 1: slutuppgift
 
-![Arrays 1: slutuppgift](Arrays1_slutuppgift.png)
+![Arrayer 1: slutuppgift](Arrays1_slutuppgift.png)
 
 Skriv nu koden så att:
 

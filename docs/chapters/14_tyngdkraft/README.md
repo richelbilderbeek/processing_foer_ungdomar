@@ -1,8 +1,8 @@
 # Tyngdkraft
 
-Under den här lektionen ska vi programmera gravitationen.
+Under den här lektionen ska vi programmera tyngdkraft.
 
-Vi kommer att använda två variabler och två "if"-satser.
+Vi kommer att använda två variabler och två `if`-satser.
 
 \pagebreak
 
@@ -45,13 +45,13 @@ void draw()
 
 ## Tyngdkraft: Lösning 1
 
-![Tyngdkraft: Lösning 1](Tyngdkraft_1.png)
+![Tyngdkraft: lösning 1](Tyngdkraft_1.png)
 
 \pagebreak
 
 ## Tyngdkraft: Uppgift 2
 
-Se till att programmet visas i helskärm.
+Se till att programmet körs i helskärm.
 
 ![Tyngdkraft: uppgift 2](Tyngdkraft_2.png)
 
@@ -98,7 +98,7 @@ void draw()
 
 Se till att bollen studsar bra mot botten.
 
-![Solglasögon](EmojiSunglasses.png) | Tips: ersätt `175` med `höjd - 25`
+![Solglasögon](EmojiSunglasses.png) | Tips: ersätt `175` med `height - 25`
 :-----------------:|:------------------------------:
 
 \pagebreak
@@ -183,7 +183,7 @@ void draw()
 
 ## Tyngdkraft: Slutuppgift
 
-Lägg till följande inuti "draw"-funktionen längst ned:
+Lägg till följande längst ned i funktionen `draw`:
 
 ```processing
 hastighet_nedat += 0.1;
@@ -193,7 +193,7 @@ Gör bollen dubbelt så stor.
 
 ![Tyngdkraft: slutuppgift](Tyngdkraft_slutuppgift_1.png)
 
-Om ditt program ser ut som bilden här nedanför, får du också
+Om ditt program ser ut som bilden här nedanför får du också
 ett klistermärke.
 
 ![Solglasögon](EmojiSunglasses.png) | Ibland händer det oväntade saker i programmering!

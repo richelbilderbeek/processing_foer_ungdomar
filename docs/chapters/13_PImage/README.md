@@ -8,7 +8,7 @@ Under den här lektionen ska vi jobba med bilder!
 
 \pagebreak
 
-## 13.1. Felmeldningen
+## 13.1. Felmeddelandet
 
 Spara den här koden. Kör koden. Vad ser du?
 
@@ -34,7 +34,7 @@ void draw()
 
 Du får ett fel!
 
-![Felmeldningen](PImage1.png)
+![Felmeddelandet](PImage1.png)
 
 ![Solglasögon](EmojiSunglasses.png) | Datorn säger att den inte kan hitta bilden!
 :-----------------:|:------------------------------:
@@ -48,14 +48,14 @@ och ladda ner den här bilden av Mario.
 
 ![mario.png](mario.png)
 
-Lägg den här bilden i en undermapp där din kod finns.
+Lägg bilden i en undermapp till mappen där din kod finns.
 
-Här är en bild som visar var filerna ska vara:
+Här är en bild som visar var filerna ska ligga:
 
 ![Mappstruktur](PImageFolderstructuur.png)
 
 - Skissen heter `PImage1.pde`. Därför finns den i mappen `PImage1`.
-  Du hittar detta i Bearbetning under `Sketch` -> `Show Sketch Map`
+  Du hittar den i Processing under `Sketch` -> `Show Sketch Folder`
 - Skissen har en mapp `data`. Den innehåller bilden `mario.png`.
 
 \pagebreak

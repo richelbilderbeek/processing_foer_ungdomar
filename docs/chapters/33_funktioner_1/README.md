@@ -1,16 +1,16 @@
 # 33. Funktioner 1
 
 Funktioner hjälper en programmerare att uttrycka sina tankar bättre:
-istället av att skriva en massa rad med kod, kan man skriva, t.ex.
+i stället för att skriva en massa rader kod kan man skriva t.ex.
 `move_enemies()`, eller `draw_menu()`.
 
-![Smiley with sunglasses](EmojiSunglasses.png) | Nu är det dags att vår kod blir skriven i engelska
+![Smiley with sunglasses](EmojiSunglasses.png) | Nu är det dags att skriva vår kod på engelska
 :-------------:|:----------------------------------------:
 
 
-## 33.1. Funktionen måste göra vad dem säger
+## 33.1. Funktionen ska göra det den säger
 
-Kolla på en minimalt Processing program:
+Kolla på ett minimalt Processing-program:
 
 ```processing
 void setup() {}
@@ -18,11 +18,11 @@ void setup() {}
 void draw() {}
 ```
 
-Den här program använder två funktioner: `setup` och `draw`.
-Namnet av `setup` funktionen är bra: den gör vad den säger.
-Namnet av `draw` funktionen blev från bra till dåligt:
-i våra första program bara ritade vi saker. Men nudagens reagerar vi
-också på tangenbordet, kankse spelar musik, kankse skriva en fil.
+Det här programmet använder två funktioner: `setup` och `draw`.
+Namnet på funktionen `setup` är bra: den gör det den säger.
+Namnet på funktionen `draw` har gått från bra till dåligt:
+i våra första program ritade vi bara saker. Men nuförtiden reagerar vi
+också på tangentbordet, kanske spelar vi musik eller skriver till en fil.
 
 ![Smiley with bowtie](EmojiBowtie.png) | En bra funktion gör exakt vad den säger
 :-------------:|:----------------------------------------:
@@ -59,24 +59,24 @@ void draw()
 }
 ```
 
-Tror du att `setup` och `draw` funktionerna gör vad den säger? Varför ja eller nej?
+Tror du att funktionerna `setup` och `draw` gör det de säger? Varför eller varför inte?
 
 \pagebreak
 
 ### 33.1. Svar
 
-`setup`funktionen gör vad den säger: den gör saker för att förbera spelet.
+Funktionen `setup` gör det den säger: den gör saker för att förbereda spelet.
 
-`draw`funktion gör mer än vad den säger:
+Funktionen `draw` gör mer än den säger:
 
-- först reagerer den på tangentborden
-- efter detta, hållar den spelaren i fönstret
+- först reagerar den på tangentbordet
+- sedan håller den kvar spelaren i fönstret
 - sist ritar den spelaren
 
-## 33.2. Att lägga till kommentar
+## 33.2. Att lägga till kommentarer
 
-Den första steg att förenkla din kod är med kommentarer som sammanfattar
-vad några rader gör, t.ex:
+Det första steget för att förenkla din kod är att skriva kommentarer som sammanfattar
+vad några rader gör, t.ex.:
 
 ```processing
 float x = 0;
@@ -115,14 +115,14 @@ void draw()
 }
 ```
 
-![Smiley with bowtie](EmojiBowtie.png) | En kommentar är inte läst av din dator
+![Smiley with bowtie](EmojiBowtie.png) | En kommentar läses inte av datorn
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-Kolla på den kod här nere:
-vilka kommentar kann du skriva här?
-Om du tror det är bättre, du får ändra radföljden!
+Kolla på koden här nedanför:
+vilka kommentarer kan du skriva här?
+Om du tycker att det blir bättre får du ändra ordningen på raderna!
 
 ```processing
 float cannon_angle = 0;
@@ -149,7 +149,7 @@ void draw()
 
 ### 33.2. Svar
 
-Bara den `draw` funktion har saker:
+Det är bara funktionen `draw` som har saker i sig:
 
 ```processing
 void draw()
@@ -169,13 +169,13 @@ void draw()
 }
 ```
 
-## 33.3. Att skapa en procedyr
+## 33.3. Att skapa en procedur
 
-En procedyr en type av funktion som har inga argument (vad det än är)
-och ger inget värde tillbaka (vad det än är). Du känner redan två:
+En procedur är en typ av funktion som inte har några argument (vad det nu är)
+och som inte ger tillbaka något värde (vad det nu är). Du känner redan till två:
 `setup` och `draw`.
 
-Att skapa en procedyr är lätt:
+Att skapa en procedur är lätt:
 
 ```processing
 void name_of_procedure()
@@ -184,7 +184,7 @@ void name_of_procedure()
 }
 ```
 
-Att använda en procedyr i din kod är lätt också:
+Att använda en procedur i din kod är också lätt:
 
 ```processing
 name_of_procedure();
@@ -192,7 +192,7 @@ name_of_procedure();
 
 \pagebreak
 
-Nu använder vi den sista exempel, och visar hur det ser ut:
+Nu använder vi det senaste exemplet och visar hur det ser ut:
 
 ```processing
 void clear_background()
@@ -221,25 +221,25 @@ void draw()
 
 \pagebreak
 
-Så har vi just skapad en `draw` funktion (som är en procedyr)
-som är väldigt lätt att läsa: den är precis engelska, utan konstigheter!
+Nu har vi alltså skapat en funktion `draw` (som är en procedur)
+som är väldigt lätt att läsa: den är ren engelska, utan konstigheter!
 
-![Smiley with sunglasses](EmojiSunglasses.png) | En bra programmerare skriver kod som är mestadels lätt att läsa
+![Smiley with sunglasses](EmojiSunglasses.png) | En bra programmerare skriver kod som för det mesta är lätt att läsa
 :-------------:|:----------------------------------------:
 
-Vi har också ersätt kommentarer med namn av funktioner.
-Det är klokt, för det behövs inte att säga samma sak två gånger.
+Vi har också ersatt kommentarer med funktionsnamn.
+Det är klokt, eftersom man inte behöver säga samma sak två gånger.
 
-![Smiley with bowtie](EmojiBowtie.png) | En bra programmerare föredra att använda klara funktionnamn över att skriva en kommentar
+![Smiley with bowtie](EmojiBowtie.png) | En bra programmerare använder hellre tydliga funktionsnamn än skriver en kommentar
 :-------------:|:----------------------------------------:
 
-Ordningen av funktionerna har inget betydelse: du får ordnar det som du
-tror är bäst.
+Ordningen på funktionerna spelar ingen roll: du får ordna dem som du
+tycker är bäst.
 
 ## 33.4. Slutuppgift
 
-I ditt eget program, använder åtminstone 5 procedyr.
-Varje procedyr måste göra precis vad den säger.
-Du får försvara dina val, men om en lärare är inte övertigad,
-räknas en procedyr inte.
+Använd minst 5 procedurer i ditt eget program.
+Varje procedur måste göra precis det den säger.
+Du får försvara dina val, men om en lärare inte är övertygad
+räknas proceduren inte.
 

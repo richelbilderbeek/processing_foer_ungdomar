@@ -1,6 +1,6 @@
 # Lektion 7: `rect` och `fill`
 
-Här ser du ett av de mest berömda spel någonsin,
+Här ser du ett av de mest berömda spelen någonsin,
 som är gjort med enkla fyrkanter som är ifyllda med olika färger:
 
 ![Tetris](Tetris.png)
@@ -12,7 +12,7 @@ men `rect` är lättare.
 
 ## 7.1. Uppgift 1
 
-Kör denna kod.
+Kör den här koden.
 
 ```processing
 float x = -50;
@@ -37,7 +37,7 @@ void draw()
 
 ### 7.1. Svar
 
-![lösning 1](RectFill1.png)
+![Lösning 1](RectFill1.png)
 
 \pagebreak
 
@@ -51,13 +51,13 @@ Lägg till följande text, efter `ellipse(x, height / 2, 100, 100);`:
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :------------------------:|:---------------------------------------------------:
-`rect (100, 200, 300, 400)` | 'Kära dator, rita ut en fyrkant med övre vänstra hörnet på `(100, 200)`, `300` pixlar bred och `400` pixlar hög.'
+`rect(100, 200, 300, 400)` | 'Kära dator, rita ut en fyrkant med övre vänstra hörnet på `(100, 200)`, `300` pixlar bred och `400` pixlar hög.'
 
 \pagebreak
 
 ### 7.2. Svar
 
-![lösning 2](RectFill2.png)
+![Lösning 2](RectFill2.png)
 
 ```processing
 float x = -50;
@@ -83,10 +83,10 @@ void draw()
 
 ## 7.3. Uppgift 3
 
-![Uppdrag 3](RectFill3.png)
+![Uppgift 3](RectFill3.png)
 
 Rita ut fyrkanten ovanpå bollen.
-Gör det genom att minska `x` och `y`-koordinaterna med 50.
+Gör det genom att minska `x`- och `y`-koordinaterna med 50.
 
 \pagebreak
 
@@ -116,13 +116,13 @@ void draw()
 
 ## 7.4. Uppgift 4
 
-![Uppdrag 4](RectFill4.png)
+![Uppgift 4](RectFill4.png)
 
 Ta nu bort den dolda bollen.
-På denna plats, använd `stroke` igen, men nu med färgen gul.
+Använd `stroke` igen på samma ställe, men nu med färgen gul.
 Kolla på färgbollen nedanför:
 
-![Färgenbollen](AdditiveColor3.png)
+![Färgcirkeln](AdditiveColor3.png)
 
 \pagebreak
 
@@ -162,7 +162,7 @@ fill(x, 0, 255);
 
 ### 7.5. Svar
 
-![Uppdrag 5](RectFill5.png)
+![Uppgift 5](RectFill5.png)
 
 ```processing
 float x = -50;
@@ -229,10 +229,10 @@ void draw()
 
 ## 7.7. Uppgift 7
 
-![Uppdrag 7](RectFill7.png)
+![Uppgift 7](RectFill7.png)
 
 Variabeln `gron` kan inte bli högre än `255`. Gör en ny `if`-sats:
-om `gron` är mer än `255`, ska `gron` bli `0`.
+om `gron` är större än `255` ska `gron` bli `0`.
 
 \pagebreak
 
@@ -269,10 +269,10 @@ void draw()
 
 ## 7.8. Uppgift 8
 
-![Uppdrag 8](RectFill8.png)
+![Uppgift 8](RectFill8.png)
 
 Den ifyllda färgen ska nu ha ett blåvärde
-som är ett slumpmässigt tal mellan `0` och `256`.
+som är ett slumpmässigt tal mellan `0` och `255`.
 
 \pagebreak
 
@@ -312,7 +312,7 @@ void draw()
 ![Slutuppgift `rect` och `fill`](RectFillEindopdracht.png)
 
 Nu ska du ändra både linjefärg och ifyllnadsfärg.
-Linjefärgen ska vara röd, men det röda värdet ska vara slumpmässigt mellan `0` och `256`.
-Ifyllnadsfärgen ska vara grön, och öka från `0` till `256` med `3` steg åt gången.
-Om grönvärdet är större än `256`, måste den sättas till `0` igen.
+Linjefärgen ska vara röd, men det röda värdet ska vara slumpmässigt mellan `0` och `255`.
+Ifyllnadsfärgen ska vara grön, och gå från `0` till `255` med `3` steg åt gången.
+Om grönvärdet är större än `255` måste det sättas till `0` igen.
 

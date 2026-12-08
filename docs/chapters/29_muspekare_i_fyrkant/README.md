@@ -5,9 +5,9 @@ om muspekaren är inuti en fyrkant.
 
 \pagebreak
 
-## 29.1. Första `if` sats
+## 29.1. Första `if`-satsen
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 void setup()
@@ -39,16 +39,16 @@ mer än 25 pixlar åt höger.
 
 \pagebreak
 
-## 29.2. Andra `if` sats
+## 29.2. Andra `if`-satsen
 
 Ändra koden så att fyrkanten blir röd när du flyttar muspekaren
-till vänster om den högra sidan av fyrkanten.
+till vänster om fyrkantens högra sida.
 
 ![Fyrkanten blir röd](muspekare_i_fyrkant_2.png)
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----:|:--------------------------------------------:
-`if (x < 200) { }`|'Bästa dator, om `x` är mindre än 200, gör vad som står mellan klammerparenteser.'
+`if (x < 200) { }`|'Kära dator, om `x` är mindre än 200, gör det som står inom måsvingarna.'
 
 \pagebreak
 
@@ -73,9 +73,9 @@ void draw()
 
 ## 29.3. Att skriva 'och'
 
-Vi kommer nu att kombinera `if`-satserna!
+Nu ska vi kombinera `if`-satserna!
 
-Ersätt `if`-satsen du har nu med detta:
+Ersätt `if`-satsen du har nu med den här:
 
 ```processing
   if (mouseX > 25 && mouseX < 100)
@@ -108,11 +108,11 @@ void draw()
 }
 ```
 
-## 29.4. `if` sats om höjden av muspekaren
+## 29.4. `if`-sats för muspekarens höjd
 
-Gör nu fyrkanten röd när muspekaren är under toppen av kvadraten.
+Gör nu fyrkanten röd när muspekaren är nedanför fyrkantens överkant.
 
-![Gör nu fyrkanten röd när muspekaren är under toppen av kvadraten](muspekare_i_fyrkant_4.png)
+![Fyrkanten är röd när muspekaren är nedanför fyrkantens överkant](muspekare_i_fyrkant_4.png)
 
 \pagebreak
 
@@ -137,4 +137,4 @@ void draw()
 
 ## 29.5. Muspekare i fyrkant: slutuppgift
 
-Gör rutan röd när muspekaren är i rutan.
+Gör fyrkanten röd när muspekaren är inuti fyrkanten.

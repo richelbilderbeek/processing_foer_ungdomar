@@ -3,7 +3,7 @@
 
 ![Bok 2](front_page_2.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|---
 5  |`line` och `stroke`
 6  |Låt bollen åka åt höger i all evighet

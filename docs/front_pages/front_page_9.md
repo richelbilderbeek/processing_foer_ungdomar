@@ -3,7 +3,7 @@
 
 ![Bok 9](front_page_9.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|-----------------------
 33 |Funktioner 1
 34 |Uppräkningar

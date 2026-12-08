@@ -31,7 +31,7 @@ void draw()
 
 ## Arrayer 2: lösning 1
 
-![Arrays 2: solution 1](Arrays2_en_rokpartikel.png)
+![Arrayer 2: lösning 1](Arrays2_en_rokpartikel.png)
 
 Hah, en rökpartikel.
 
@@ -39,7 +39,7 @@ Hah, en rökpartikel.
 
 ## Arrayer 2: Uppgift 2
 
-![Arrays 2: assignment 2](Arrays2_tva_rokpartikel.png)
+![Arrayer 2: uppgift 2](Arrays2_tva_rokpartikel.png)
 
 Gör en andra rökpartikel.
 
@@ -77,7 +77,7 @@ Använd nu en array, utan `for`-loop.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`float[] xs`|'Kära dator, kom ihåg många bråktal i en array som heter `xs`'
+`float[] xs`|'Kära dator, kom ihåg många decimaltal i en array som heter `xs`'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
@@ -120,13 +120,13 @@ void draw()
 
 ## Arrayer 2: Uppgift 4
 
-![Arrays 2: uppgift 4](Arrays2_tre_rokpartikel.png)
+![Arrayer 2: uppgift 4](Arrays2_tre_rokpartikel.png)
 
 Använd nu `for`-loopar. Gör så att både arrayen `xs` och `ys` innehåller tre lådor.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`for (int i=0; i<3; i=i+1) {}`|'Kära dator, gör vad som står mellan måsvingarna. Låt `i` starta med värdet `0` och räkna upp så länge värdet är mindre `3`, med `1` steg i taget'
+`for (int i=0; i<3; i=i+1) {}`|'Kära dator, gör det som står inom måsvingarna. Låt `i` börja med värdet `0` och räkna uppåt så länge värdet är mindre än `3`, med `1` steg i taget'
 
 \pagebreak
 
@@ -163,13 +163,13 @@ void draw()
 
 ## Arrayer 2: Uppgift 5
 
-![Arrays 2: uppgift 5](Arrays2_fyra_rokpartikel.png)
+![Arrayer 2: uppgift 5](Arrays2_fyra_rokpartikel.png)
 
 Varje rökpartikel får nu sin egen röda kantfärg:
 
 * Skapa en tredje array som heter `rs`, för de röda nyanserna på rökpartiklarna
-* I `rs` måste siffrorna `0`, `64`, `128` och `196` finnas
-* De röda nyanserna ska slumpmässigt öka eller minska i rödhet
+* `rs` ska innehålla talen `0`, `64`, `128` och `196`
+* De röda nyanserna ska slumpmässigt bli rödare eller mindre röda
 * Kanten på den första rökpartikeln ska få den första röda nyansen. Tips: använd `stroke`
 
 ![Bowtie](EmojiBowtie.png) | Tips: använd `stroke` för kantfärgen
@@ -215,13 +215,13 @@ void draw()
 
 ## Arrayer 2: Slutuppgift
 
-![Arrays 2: final assignment](Arrays2_slutuppgift.png)
+![Arrayer 2: slutuppgift](Arrays2_slutuppgift.png)
 
 Gör nu koden så att:
 
 * det finns 256 rökpartiklar.
 * varje rökpartikel har sitt eget *blå* värde
-* den första rökpartikeln har ett blått värde på noll. Den andra rökpartikeln har ett blått värde på ett. Den tredje rökpartikeln har ett blått värde på två. Och så vidare
+* den första rökpartikeln har blåvärdet noll. Den andra rökpartikeln har blåvärdet ett. Den tredje rökpartikeln har blåvärdet två. Och så vidare
 * ifyllnadsfärgen ska vara blå den här gången, inte kanten
 
 ![Bowtie](EmojiBowtie.png) | Tips: använd `fill` för ifyllnadsfärgen

@@ -3,7 +3,7 @@
 
 ![Bok 4](front_page_4.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|------------
 12 |`fullScreen`
 13 |`PImage`

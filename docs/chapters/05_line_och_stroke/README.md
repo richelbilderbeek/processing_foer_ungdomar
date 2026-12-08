@@ -2,11 +2,11 @@
 
 ![Moria, ett av de allra första spelen med färg](line_och_stroke_moria.png)
 
-Under den här lektionen kommer vi att lära oss att rita färgade linjer.
+Under den här lektionen ska vi lära oss att rita färgade linjer.
 
 \pagebreak
 
-## 5.1. `line` och `stroke`: uppgift 1
+## 5.1. `line` och `stroke`: Uppgift 1
 
 Kör den här koden:
 
@@ -26,7 +26,7 @@ void draw()
 :-----:|:--------------------------------------------:
 `line(0, 100, 300, 200);` | 'Kära dator, rita ut en linje från `(0, 100)` till `(300, 200)`.'
 
-![Solglasögon](EmojiSunglasses.png) | `(100, 200)` är pixeln som är `100` pixlar till höger om och `200` pixlar under fönstrets övre vänstra hörn
+![Solglasögon](EmojiSunglasses.png) | `(100, 200)` är pixeln som ligger `100` pixlar till höger om och `200` pixlar nedanför fönstrets övre vänstra hörn
 :-----------------:|:-----------------------------:
 
 \pagebreak
@@ -42,7 +42,7 @@ void draw()
 ![Uppgift 2](line_och_stroke_2.png)
 
 Ändra linjen så att den går till det övre högra hörnet,
-istället för till den nedre högra hörnet.
+i stället för till det nedre högra hörnet.
 
 \pagebreak
 
@@ -65,7 +65,7 @@ void draw()
 ## 5.4. Uppgift 3
 
 Ändra linjen så att den börjar längst ner till vänster
-istället för i mitten på vänster sida.
+i stället för i mitten på vänster sida.
 
 ![Uppgift 3](line_och_stroke_3.png)
 
@@ -89,8 +89,8 @@ void draw()
 
 ## 5.5. Uppgift 4
 
-Låt linjen gå från nedre vänster till överst till höger,
-men använd nu `width` och `height` istället.
+Låt linjen gå från det nedre vänstra hörnet till det övre högra hörnet,
+men använd nu `width` och `height` i stället.
 
 ![Uppgift 4](line_och_stroke_4.png)
 
@@ -117,7 +117,7 @@ void draw()
 ![Uppgift 5](line_och_stroke_5.png)
 
 Låt nu linjen starta i vänstra kanten på en slumpmässig höjd.
-Du gör detta med `random`.
+Det gör du med `random`.
 
 \pagebreak
 
@@ -165,7 +165,7 @@ void draw()
 
 ![Uppgift 7](line_och_stroke_7.png)
 
-Precis ovanför meningen med `line`, skriv nu texten `stroke(255, 0, 0);`.
+Skriv nu texten `stroke(255, 0, 0);` precis ovanför raden med `line`.
 
 \pagebreak
 
@@ -195,7 +195,7 @@ void draw()
 
 ![Uppgift 8](line_och_stroke_8.png)
 
-Gör linjerna cyan (ljusblå) nu. Titta på figuren 'Färgcirkel' hur du gör det
+Gör linjerna cyan (ljusblå) nu. Titta på figuren 'Färgcirkel' för att se hur du gör det.
 
 ![Färgcirkel](AdditiveColor3.png)
 
@@ -227,7 +227,7 @@ void draw()
 
 ![Uppgift 9](line_och_stroke_9.png)
 
-Sätt nu det röda värdet till ett slumpmässigt tal mellan 0 och 256.
+Sätt nu det röda värdet till ett slumpmässigt tal mellan 0 och 255.
 
 \pagebreak
 
@@ -252,6 +252,6 @@ void draw()
 
 ![Slutuppgift `line` och `stroke`](line_och_stroke_slutuppgift.png)
 
-Låt nu linjer börja och sluta på slumpmässiga platser.
+Låt nu linjerna börja och sluta på slumpmässiga platser.
 Linjefärgen måste också vara slumpmässig.
 

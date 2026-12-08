@@ -1,10 +1,10 @@
-# Boll som studsar snett
+# Bollen som studsar snett
 
-Under den här lektionen ska vi studsa en boll snett diagonalt.
+Under den här lektionen ska vi låta en boll studsa diagonalt.
 
 \pagebreak
 
-## Boll som studsar: uppgift 1
+## Bollen som studsar snett: uppgift 1
 
 ```processing
 float x = 150;
@@ -30,7 +30,7 @@ void draw()
 }
 ```
 
-![Boll som studsar snett: uppgift 1](bollen_som_studsar_snett_1.png)
+![Bollen som studsar snett: uppgift 1](bollen_som_studsar_snett_1.png)
 
 * Skriv den här koden
 * Skapa en ny variabel som heter `y`.
@@ -39,11 +39,11 @@ void draw()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`float y = 50;` | 'Kära dator, kom ihåg talet `y` med ett startvärde av `50`.'
+`float y = 50;` | 'Kära dator, kom ihåg talet `y` med startvärdet `50`.'
 
 \pagebreak
 
-## Boll som studsar: lösning 1
+## Bollen som studsar snett: lösning 1
 
 ```processing
 float x = 150;
@@ -72,16 +72,16 @@ void draw()
 
 \pagebreak
 
-## Boll som studsar: uppgift 2
+## Bollen som studsar snett: uppgift 2
 
-![Boll som studsar snett: uppgift 2](bollen_som_studsar_snett_2.png)
+![Bollen som studsar snett: uppgift 2](bollen_som_studsar_snett_2.png)
 
 Skapa en ny variabel som heter `hastighet_nerat`.
-Ge det initialvärdet för `1`. Bollen behöver inte röra sig än.
+Ge den startvärdet `1`. Bollen behöver inte röra sig än.
 
 \pagebreak
 
-## Boll som studsar: lösning 2
+## Bollen som studsar snett: lösning 2
 
 ```processing
 float x = 150;
@@ -111,15 +111,15 @@ void draw()
 
 \pagebreak
 
-## Boll som studsar: uppgift 3
+## Bollen som studsar snett: uppgift 3
 
-![Boll som studsar snett: uppgift 3](bollen_som_studsar_snett_3.png)
+![Bollen som studsar snett: uppgift 3](bollen_som_studsar_snett_3.png)
 
 Låt nu bollen röra sig nedåt också. Den behöver inte studsa ännu.
 
 \pagebreak
 
-## Boll som studsar: lösning 3
+## Bollen som studsar snett: lösning 3
 
 ```processing
 float x = 150;
@@ -150,15 +150,15 @@ void draw()
 
 \pagebreak
 
-## Boll som studsar: uppgift 4
+## Bollen som studsar snett: uppgift 4
 
-![Boll som studsar snett: uppgift 4](bollen_som_studsar_snett_4.png)
+![Bollen som studsar snett: uppgift 4](bollen_som_studsar_snett_4.png)
 
-Låt nu bollen studsa upp när den når till botten av fönstret.
+Låt nu bollen studsa uppåt när den når fönstrets nederkant.
 
 \pagebreak
 
-## Boll som studsar: lösning 4
+## Bollen som studsar snett: lösning 4
 
 ```processing
 float x = 150;
@@ -193,8 +193,8 @@ void draw()
 
 \pagebreak
 
-## Boll som studsar: slutuppgift
+## Bollen som studsar snett: slutuppgift
 
-![Boll som studsar snett: Avslutningsuppgift](bollen_som_studsar_snett_slutuppgift.png)
+![Bollen som studsar snett: slutuppgift](bollen_som_studsar_snett_slutuppgift.png)
 
-Låt nu bollen studsa neråt också när den når toppen av fönstret.
+Låt nu bollen studsa nedåt också när den når fönstrets överkant.

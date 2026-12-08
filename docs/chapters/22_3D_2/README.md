@@ -1,12 +1,12 @@
-# 3D Lektion 2: styra klotet
+# 3D-lektion 2: styra klotet
 
-Under den här lektionen ska vi göra en 3D-bollrörelse.
+Under den här lektionen ska vi få en boll att röra sig i 3D.
 
 \pagebreak
 
 ## 3D 2: uppgift 1
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 float x = 0;
@@ -40,8 +40,8 @@ Vad ser du?
 
 ![3D 2: lösning 1](3D2_2.png)
 
-Du ser en boll som du kan gå till med `a` och `d`
-kan flytta åt vänster och höger.
+Du ser en boll som du kan flytta åt vänster och höger
+med `a` och `d`.
 
 Om man tittar noga kan man se att den vitaste delen av bollen också byter plats.
 
@@ -49,8 +49,8 @@ Om man tittar noga kan man se att den vitaste delen av bollen också byter plats
 
 ## 3D 2: uppgift 2
 
-* Se till att bollen nu också kan gå upp och ner, med tangenterna `w` och `s`
-* Skapa en ny variabel, t.ex. "y", med initialvärdet "höjd / 2".
+* Se till att bollen nu också kan röra sig upp och ner, med tangenterna `w` och `s`
+* Skapa en ny variabel, t.ex. `y`, med startvärdet `height / 2`.
 
 ![3D 2: uppgift 2](3D2_2.png)
 
@@ -83,9 +83,9 @@ void draw()
 
 ## 3D 2: Slutuppgift
 
-* Få bollen att gå fram och tillbaka med tangenterna `q` och `e`
-* Skapa en ny variabel, t.ex. "z", med initialt värde noll
+* Få bollen att röra sig framåt och bakåt med tangenterna `q` och `e`
+* Skapa en ny variabel, t.ex. `z`, med startvärdet noll
 
-Det här kan se annorlunda ut än du förväntar dig!
+Det här kan se annorlunda ut än du väntar dig!
 
 ![3D 2: uppgift 3](3D2_slutuppgift.png)

@@ -5,9 +5,9 @@
 Kurs 'Processing för ungdomar'.
 
 - [Installera Processing](chapters/installera_processing/README.md)
-- [Böcker](books/README.md): böckerna och häfterna för att skriva ut
+- [Böcker](books/README.md): böckerna och häftena för att skriva ut
 - [Kapitel](chapters/README.md): fristående kapitel
-- [Lektionskort](lesson_cards/README.md): lektionskorterna
+- [Lektionskort](lesson_cards/README.md): lektionskorten
 - [Vanliga frågor](faq.md): vanliga frågor
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21807366.svg)](https://doi.org/10.5281/zenodo.21807366)

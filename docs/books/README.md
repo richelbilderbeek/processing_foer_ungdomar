@@ -1,8 +1,8 @@
-# Böckerna och häfterna
+# Böckerna och häftena
 
-Böckerna och häfterna av kursen 'Processing för ungdomar'.
+Böckerna och häftena i kursen 'Processing för ungdomar'.
 
-Böckerna är i A4 format, häfterna i A5 format.
+Böckerna är i A4-format, häftena i A5-format.
 
 Bok  |Bok (A4)             |Häfte (A5)
 -----|---------------------|------------------------

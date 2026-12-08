@@ -1,12 +1,12 @@
-# 3D Lektion 4: ljussättning
+# 3D-lektion 4: ljussättning
 
-Under den här lektionen ska vi exponera en 3D-boll.
+Under den här lektionen ska vi belysa en 3D-boll.
 
 \pagebreak
 
 ## 3D 4: uppgift 1
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 float ljus_rikting_x = 1;
@@ -34,7 +34,7 @@ Vad ser du?
 
 ![3D 4: lösning 1](3D4_1.png)
 
-Du kommer att se en boll med ett vitt ljus på.
+Du ser en boll som är belyst med vitt ljus.
 
 \pagebreak
 
@@ -42,7 +42,7 @@ Du kommer att se en boll med ett vitt ljus på.
 
 * Se till att `ljus_riktning_x` kan bli lägre och högre, med tangenterna `w` och `s`
 
-Observera: endast tre positioner är möjliga!
+Obs: bara tre lägen är möjliga!
 
 ![3D 4: uppgift 2](3D4_2.png)
 
@@ -75,12 +75,12 @@ void draw()
 
 \pagebreak
 
-## 3D 3: uppgift 3
+## 3D 4: uppgift 3
 
-* Ställ in ljusets y-riktning till ett.
-* Gör färgen på ljusröd
+* Ställ in ljusets y-riktning på ett.
+* Gör färgen ljusröd
 
-Obs: endast fem positioner är möjliga!
+Obs: bara fem lägen är möjliga!
 
 ![3D 4: uppgift 3](3D4_3.png)
 
@@ -116,10 +116,10 @@ void draw()
 
 ## 3D 4: Slutuppgift
 
-* Skapa en ny variabel, t.ex. `ljus_riktning_y`, med initialvärdet noll
+* Skapa en ny variabel, t.ex. `ljus_riktning_y`, med startvärdet noll
 * Se till att `ljus_riktning_y` kan bli lägre och högre, med tangenterna `w` och `s`
-* Gör den ljusa färgen grön
+* Gör ljusets färg grön
 
-Nu kan ljusstrålen rotera fint.
+Nu kan ljuset rotera fint.
 
 ![3D 4: slutuppgift](3D4_slutuppgift.png)

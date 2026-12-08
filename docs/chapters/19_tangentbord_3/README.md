@@ -10,7 +10,7 @@ Under den här lektionen ska vi styra en prick med tangentbordet.
 
 ![Intro](tangentbord_3_intro.png)
 
-Detta är vår startkod. Skriv denna kod över:
+Det här är vår startkod. Skriv av den här koden:
 
 ```c++
 float x = 0;
@@ -43,14 +43,14 @@ void draw()
 
 Starta programmet och tryck på ADSW för att ändra riktning.
 
-![Solglasögon](EmojiSunglasses.png) | På engelska använder du en punkt i ett kommanummer
+![Solglasögon](EmojiSunglasses.png) | På engelska använder man punkt i stället för komma i decimaltal
 :-----------------:|:-----------------------------:
 
 \pagebreak
 
 ## Tangentbord 3: Uppgift 1
 
-När spelaren går ut till höger, gör så att den kommer tillbaka till vänster.
+När spelaren åker ut till höger, se till att den kommer tillbaka till vänster.
 
 ![Uppgift 1](tangentbord_3_1.png)
 
@@ -92,14 +92,14 @@ void draw()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`if (x > width) x = 0`|'Bästa dator, om `x` är större än `width`, ställ `x` till `0`.'
+`if (x > width) x = 0`|'Kära dator, om `x` är större än `width`, sätt `x` till `0`.'
 
 \pagebreak
 
 ## Tangentbord 3: Uppgift 2
 
-Se till att *även* om spelaren längst upp på skärmen släcks, att
-det visas längst ner.
+Se till att spelaren, när den åker ut längst upp på skärmen, *också*
+dyker upp längst ner.
 
 ![Uppgift 2](tangentbord_3_2.png)
 
@@ -144,4 +144,4 @@ void draw()
 
 Se till att spelaren alltid finns kvar i bilden.
 
-![End Assignment](tangentbord_3_slutuppgift.png)
+![Slutuppgift](tangentbord_3_slutuppgift.png)

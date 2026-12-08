@@ -6,7 +6,7 @@ I den här lektionen ska vi lära oss hur man mäter om två cirklar krockar.
 
 ## 31.1. Cirklar krockar: uppgift 1
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 float x1 = 150;
@@ -38,7 +38,7 @@ Vad ser du?
 
 En cirkel. Om du flyttar muspekaren in i den blir den röd.
 
-![n cirkel. Om du flyttar muspekaren in i den blir den röd](cirklar_krockar_1.png)
+![En cirkel. Om du flyttar muspekaren in i den blir den röd](cirklar_krockar_1.png)
 
 \pagebreak
 
@@ -54,8 +54,8 @@ float d2 = 60;
 float r2 = d2 / 2;
 ```
 
-Rita en andra cirkel centrerad på `(x2, y2)` och bredd en
-höjd `d2`.
+Rita en andra cirkel med mittpunkten `(x2, y2)` och med bredden och
+höjden `d2`.
 
 \pagebreak
 
@@ -84,9 +84,9 @@ Vad ser du?
 
 \pagebreak
 
-## 31.3. Cirklar röra sig
+## 31.3. Cirklar som rör sig
 
-Lägg till i `draw`-funktionen:
+Lägg till i funktionen `draw`:
 
 ```processing
 x2 = x2 + random(-1, 1);
@@ -99,7 +99,7 @@ Vad ser du?
 
 ### 31.3. Svar
 
-Du kommer att se att den lilla cirkeln rör sig.
+Du ser att den lilla cirkeln rör sig.
 
 ![Den lilla cirkeln rör sig](cirklar_krockar_3.png)
 
@@ -107,7 +107,7 @@ Du kommer att se att den lilla cirkeln rör sig.
 
 ## 31.4. Att krocka rätt
 
-Ändra `if`-satsen till `draw`-funktionen till:
+Ändra `if`-satsen i funktionen `draw` till:
 
 ```processing
   if (dist(x1, y1, x2, y2) < r1 + r2)
@@ -120,13 +120,13 @@ Vad ser du?
 
 ### 31.4. Svar
 
-Du kan ser cirklarna bli röda när de krockar:
+Du ser att cirklarna blir röda när de krockar:
 
-![Cirklarna bli röda när de krockar](cirklar_krockar_4.png)
+![Cirklarna blir röda när de krockar](cirklar_krockar_4.png)
 
 ## 31.5. Slutuppgift
 
 Få också den stora cirkeln att röra sig.
-Krockar dem, så ska dem bli röda.
+Om de krockar ska de bli röda.
 
-![Båda cirklar rör sig](cirklar_krockar_slutuppgift.png)
+![Båda cirklarna rör sig](cirklar_krockar_slutuppgift.png)

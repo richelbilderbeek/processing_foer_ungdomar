@@ -3,7 +3,7 @@
 
 ![Bok 5: tangentbord](front_page_5.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|----------------------------
 17 |Tangentbord 1: Qix
 18 |Tangentbord 2: Tron

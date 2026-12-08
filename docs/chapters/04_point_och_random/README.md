@@ -20,13 +20,13 @@ Din skärm har många rutor som består av pixlar.
 
 Ju fler pixlar skärmen har desto skarpare blir bilderna.
 Du kan se det på gamla/retro datorspel:
-de har färre pirxlar vilket gör bilderna kantigare.
+de har färre pixlar, vilket gör bilderna kantigare.
 
 ![Super Mario Bros 1](NES_Super_Mario_Bros.png)
 
 \pagebreak
 
-## 4.2. uppgift 1
+## 4.2. Uppgift 1
 
 Kör följande kod:
 
@@ -169,7 +169,7 @@ void draw()
 ![`point` och `random`: uppgift 6](point_och_random_6.png)
 
 Rita ut en ny pixel, längst upp till höger på fönstret.
-Använd `width - 1` som det första talet inom parentesarna för `point`.
+Använd `width - 1` som det första talet inom parentesen för `point`.
 
 \pagebreak
 

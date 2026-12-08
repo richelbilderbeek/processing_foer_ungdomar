@@ -6,7 +6,7 @@ I den här lektionen ska vi studsa en boll horisontellt från sida till sida.
 
 \pagebreak
 
-## Bollen som studsar horisontellt: uppgift 1
+## Bollen som studsar horisontellt: Uppgift 1
 
 ```processing
 float x = 300;
@@ -32,10 +32,10 @@ Skriv in den här koden. Sätt värdet på `hastighet` till `1`. Vad ser du?
 
 \pagebreak
 
-## Bollen som studsar horisontellt: lösning 1
+## Bollen som studsar horisontellt: Lösning 1
 
-Du kan se att bollen rör sig långsamt åt höger. Om bollen
-åker ut ur fönstret till höger, ska den dyka upp igen på fönstrets vänstra sida.
+Du ser att bollen rör sig långsamt åt höger. När bollen
+åker ut ur fönstret till höger dyker den upp igen på fönstrets vänstra sida.
 
 ```processing
 float x = 300;
@@ -61,13 +61,13 @@ void draw()
 
 \pagebreak
 
-## Bollen som studsar horisontellt: uppgift 2
+## Bollen som studsar horisontellt: Uppgift 2
 
 Sätt värdet på `hastighet` till `0`. Vad ser du?
 
 \pagebreak
 
-## Bollen som studsar horisontellt: lösning 2
+## Bollen som studsar horisontellt: Lösning 2
 
 Bollen är nu stilla.
 
@@ -95,16 +95,16 @@ void draw()
 
 \pagebreak
 
-## Bollen som studsar horisontellt: uppgift 3
+## Bollen som studsar horisontellt: Uppgift 3
 
 Sätt värdet på `hastighet` till `-1`. Vad ser du?
 
-![Sunglasses](EmojiSunglasses.png) | Talet `-1` uttalas som 'minus ett'. Det är nummer ett lägre än noll.
+![Sunglasses](EmojiSunglasses.png) | Talet `-1` uttalas 'minus ett'. Det är ett mindre än noll.
 :-----------------:|:-----------------------------:
 
 \pagebreak
 
-## Bollen som studsar horisontellt: lösning 3
+## Bollen som studsar horisontellt: Lösning 3
 
 Bollen rör sig nu åt vänster och syns inte längre.
 
@@ -132,16 +132,16 @@ void draw()
 
 \pagebreak
 
-## Bollen som studsar horisontellt: uppgift 4
+## Bollen som studsar horisontellt: Uppgift 4
 
-![Bollen som studsar horisontellt: command 4](bollen_som_studsar_horisontellt_4.png)
+![Bollen som studsar horisontellt: uppgift 4](bollen_som_studsar_horisontellt_4.png)
 
-Se till att om bollen åker ut ur fönstret till vänster, så återkommer den på höger sida.
-Gör detta genom att göra en till `if`-sats.
+Se till att bollen, när den åker ut ur fönstret till vänster, kommer tillbaka på höger sida.
+Gör det genom att skriva en till `if`-sats.
 
 \pagebreak
 
-## Bollen som studsar horisontellt: lösning 4
+## Bollen som studsar horisontellt: Lösning 4
 
 ```processing
 float x = 300;
@@ -169,22 +169,22 @@ void draw()
 
 \pagebreak
 
-## Bollen som studsar horisontellt: uppgift 5
+## Bollen som studsar horisontellt: Uppgift 5
 
-Tänk efter nu, vad måste göras med `hastighet` för att få bollen att studsa (från vänster till höger)?
+Tänk efter: vad måste göras med `hastighet` för att få bollen att studsa (mellan vänster och höger)?
 
-Om du vågar, prova detta utan att läsa mer!
+Om du vågar, prova det utan att läsa vidare!
 
 \pagebreak
 
-## Bollen som studsar horisontellt: lösning 5
+## Bollen som studsar horisontellt: Lösning 5
 
-Om den träffar vänster sida ska bollen åka åt höger. Om den träffar höger sida måste bollen åka åt vänster.
+När den träffar vänster sida ska bollen åka åt höger. När den träffar höger sida måste bollen åka åt vänster.
 
 ![Smiley](EmojiSmiley.png) | Om bollen ... | då måste den ...
 :---:|:------:|:------:
-![Boll till vänster](bollen_som_studsar_horisontellt_vaenster_smaa.png) | kommer till vänster | går till höger
-![Boll på höger sida](bollen_som_studsar_horisontellt_hoeger_smaa.png) | kommer till höger | går till vänster
+![Boll till vänster](bollen_som_studsar_horisontellt_vaenster_smaa.png) | kommer till vänster | åka åt höger
+![Boll på höger sida](bollen_som_studsar_horisontellt_hoeger_smaa.png) | kommer till höger | åka åt vänster
 
 ![Dator](EmojiComputer.png) | `if(...)` | `{}`
 :---:|:------:|:------:
@@ -193,15 +193,15 @@ Om den träffar vänster sida ska bollen åka åt höger. Om den träffar höger
 
 \pagebreak
 
-## Bollen som studsar horisontellt: uppgift 6
+## Bollen som studsar horisontellt: Uppgift 6
 
 ![Uppgift 6](bollen_som_studsar_horisontellt_6.png)
 
-Låt nu bollen studsa från vänster till höger.
+Låt nu bollen studsa mellan vänster och höger.
 
 \pagebreak
 
-## Bollen som studsar horisontellt: lösning 6
+## Bollen som studsar horisontellt: Lösning 6
 
 ```processing
 float x = 300;
@@ -229,15 +229,15 @@ void draw()
 
 \pagebreak
 
-## Bollen som studsar horisontellt: uppgift 7
+## Bollen som studsar horisontellt: Uppgift 7
 
 ![Uppgift 7](bollen_som_studsar_horisontellt_7.png)
 
-Låt nu bollen åka med en hastighet av 2 pixlar åt gången.
+Låt nu bollen åka med en hastighet på 2 pixlar åt gången.
 
 \pagebreak
 
-## Bollen som studsar horisontellt: lösning 7
+## Bollen som studsar horisontellt: Lösning 7
 
 ```processing
 float x = 300;
@@ -265,7 +265,7 @@ void draw()
 
 \pagebreak
 
-## Bollen som studsar horisontellt: uppgift 8
+## Bollen som studsar horisontellt: Uppgift 8
 
 Ändra koden:
 
@@ -276,14 +276,14 @@ från              | till
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`hastighet = -hastighet;` | 'Kära dator, ändra minus- eller plustecknet på hastighet'
+`hastighet = -hastighet;` | 'Kära dator, byt minus- eller plustecknet på hastighet'
 
 ![Sunglasses](EmojiSunglasses.png) | Talet '-1' har ett minustecken
 :-----------------:|:-----------------------------:
 
 \pagebreak
 
-## Bollen som studsar horisontellt: lösning 8
+## Bollen som studsar horisontellt: Lösning 8
 
 ![Uppgift 8](bollen_som_studsar_horisontellt_8.png)
 
@@ -313,9 +313,9 @@ void draw()
 
 \pagebreak
 
-## Bollen som studsar horisontellt: slutuppgift
+## Bollen som studsar horisontellt: Slutuppgift
 
-![bollen som studsar horisontellt: slutuppgift](bollen_som_studsar_horisontellt_slutuppgift.png)
+![Bollen som studsar horisontellt: slutuppgift](bollen_som_studsar_horisontellt_slutuppgift.png)
 
 Låt nu bollen studsa upp och ner.
 

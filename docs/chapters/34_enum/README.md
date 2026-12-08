@@ -1,13 +1,13 @@
 # 34. `enum` och spelstatus
 
-Du har redan användt **datatypen** `float`.
-En datatyp är arten av data, till exempel, en kommavärde.
-Men ibland vill man säga något annat, till exampel,
-i vilken tillstånd en spel är. Med en **enum** kan du göra detta.
+Du har redan använt **datatypen** `float`.
+En datatyp är en sorts data, till exempel ett decimaltal.
+Men ibland vill man säga något annat, till exempel
+vilket tillstånd ett spel är i. Med en **enum** kan du göra det.
 
-## 34.1
+## 34.1. Uppgift
 
-Här har vi kod som visar vår problem:
+Här har vi kod som visar vårt problem:
 
 ```processing
 float game_state = 0;
@@ -37,11 +37,11 @@ void draw()
 
 \pagebreak
 
-Problemet är att det är onaturligt att använda en noll eller ett
-för en speltillstånd. Istället ska vi envända en
+Problemet är att det är onaturligt att använda en nolla eller en etta
+för ett speltillstånd. I stället ska vi använda en
 uppräkning (på engelska: 'enumeration') med nyckelordet `enum`.
 
-Här ser en uppräkning ut:
+Så här ser en uppräkning ut:
 
 ```processing
 enum GameState {
@@ -49,30 +49,30 @@ enum GameState {
 }
 ```
 
-Namnet av en uppräkning börja med en stor bokstav och har kamelfall
-(engelsa: 'Camel case'),
-dvs stora bokstäver för varje nästa ord.
-Namn av uppräkningselementer är i skrikfall
-(engelse: 'Scream case'),
-dvs alla bokstäver är stora.
+Namnet på en uppräkning börjar med stor bokstav och skrivs i kamelnotation
+(på engelska: 'camel case'),
+dvs. med stor bokstav i början av varje nytt ord.
+Namnen på uppräkningens element skrivs med versaler
+(på engelska: 'screaming case'),
+dvs. alla bokstäver är stora.
 
-Med den här uppräkning i din kod, kann du översätta
-den oklara kod här:
+Med den här uppräkningen i din kod kan du översätta
+den här otydliga koden:
 
 ```processing
 float game_state = 0;
 ```
 
-till den här klarare kod:
+till den här tydligare koden:
 
 ```processing
 GameState game_state = GameState.MENU;
 ```
 
-Också på andra ställe kan ändra `0` till `GameState.MENU`
+Även på andra ställen kan du ändra `0` till `GameState.MENU`
 och `1` till `GameState.GAME`.
 
-Får koden att funkar med en uppräkning.
+Få koden att funka med en uppräkning.
 
 \pagebreak
 
@@ -112,10 +112,10 @@ void draw()
 
 ## 34.2. Slutuppgift
 
-Lägg till en uppräkningsvärde: `GAME_WON` (man kan inte dö i ditt spel ännu).
-Använder ett nytt funktion kallad `draw_game_won` för att visar detta.
+Lägg till ett värde i uppräkningen: `GAME_WON` (man kan inte dö i ditt spel ännu).
+Använd en ny funktion som heter `draw_game_won` för att visa det.
 
-I menyn, om du trycker på en tangent, blir tillståndet av spelet till `GAME`.
-I spelet, om du trycker på en tangent, blir tillståndet `GAME_WON`.
-När speleran har vunnit, om hen trycker på en tangent,
+Om du trycker på en tangent i menyn blir spelets tillstånd `GAME`.
+Om du trycker på en tangent i spelet blir tillståndet `GAME_WON`.
+När spelaren har vunnit och trycker på en tangent
 blir tillståndet `MENU` igen.

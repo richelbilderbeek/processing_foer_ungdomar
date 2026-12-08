@@ -1,6 +1,6 @@
 # `fullScreen`
 
-`fullScreen` är en funktion som låter dig förstora fönstret för ditt program till samma storlek som datorns skärm.
+`fullScreen` är en funktion som låter dig göra ditt programs fönster lika stort som datorns skärm.
 
 \pagebreak
 
@@ -22,9 +22,9 @@ void draw()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :----------------------------:|:----------------------------------------:
-`rect (100, 200, 300, 400)` | 'Kära dator, rita en rektangel där' (100, 200) 'är koordinaten för det övre vänstra hörnet och där bredden på rektangeln är 300 pixlar och höjden 400 pixlar. '
-`width / 4` | 'Kära dator, ange här fönstrets bredd, dividerat med fyra'
-`height / 4` | 'Kära dator, ange här fönstrets höjd, dividerat med fyra'
+`rect(100, 200, 300, 400)` | 'Kära dator, rita en rektangel där `(100, 200)` är koordinaten för det övre vänstra hörnet, och där rektangelns bredd är 300 pixlar och höjd 400 pixlar.'
+`width / 4` | 'Kära dator, ange här fönstrets bredd, delat med fyra'
+`height / 4` | 'Kära dator, ange här fönstrets höjd, delat med fyra'
 
 \pagebreak
 
@@ -113,7 +113,7 @@ void draw()
 
 ## `fullScreen`: uppgift 5
 
-Rita ut en rektangel i mitten på skärmen, med hälften av skärmens bredd,
+Rita ut en rektangel i mitten på skärmen, med halva skärmens bredd
 och höjden 500 pixlar.
 
 ![`fullScreen`: uppgift 5](fullscreen_5.png)
@@ -138,6 +138,6 @@ void draw()
 
 ## `fullScreen`: slutuppgift
 
-![`fullScreen`: slutuppgiftt](fullscreen_6.png)
+![`fullScreen`: slutuppgift](fullscreen_6.png)
 
 Rita ut en rektangel i mitten på skärmen som är hälften så bred och hälften så hög som skärmen.

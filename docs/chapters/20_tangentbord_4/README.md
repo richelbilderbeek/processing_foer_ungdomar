@@ -10,7 +10,7 @@ I den här lektionen ska vi styra en kanon med pilarna.
 
 ![Intro](tangentbord_4_intro.png)
 
-Detta är vår startkod. Skriv denna kod över:
+Det här är vår startkod. Skriv av den här koden:
 
 ```c++
 float vinkel = 1.5707963268; // Halften av pi
@@ -39,7 +39,7 @@ void draw()
 }
 ```
 
-Starta programmet och använd vänster- och högerpilarna för att styra kanonen
+Starta programmet och använd vänster- och högerpilarna för att styra kanonen.
 
 ![Solglasögon](EmojiSunglasses.png) | Med `final` säger du att en variabel inte får ändras
 :-----------------:|:-----------------------------:
@@ -48,9 +48,9 @@ Starta programmet och använd vänster- och högerpilarna för att styra kanonen
 
 ## Tangentbord 4: Uppgift 1
 
-Se till att pistolens vinkel inte är det
-0,7853981634 (en kvart pi) kommer.
-Kanonen måste då stanna på det hörnet.
+Se till att kanonens vinkel inte blir mindre än
+0,7853981634 (en fjärdedel av pi).
+Kanonen ska då stanna vid den vinkeln.
 
 ![Uppgift 1](tangentbord_4_1.png)
 
@@ -58,7 +58,7 @@ Kanonen måste då stanna på det hörnet.
 
 ## Tangentbord 4: Lösning 1
 
-Du behöver en "om"-sats:
+Du behöver en `if`-sats:
 
 ```c++
 float vinkel = 1.5707963268; // Halften av pi
@@ -92,8 +92,8 @@ void draw()
 
 ## Tangentbord 4: Slutuppgift
 
-Se till att pistolens vinkel inte är över
-2,35619449019 (tre fjärdedels av pi) kommer.
-Kanonen måste då stanna på det hörnet.
+Se till att kanonens vinkel inte blir större än
+2,35619449019 (tre fjärdedelar av pi).
+Kanonen ska då stanna vid den vinkeln.
 
 ![Tangentbord 4: Slutuppgift](tangentbord_4_slutuppgift.png)

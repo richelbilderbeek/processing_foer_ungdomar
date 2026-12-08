@@ -1,13 +1,13 @@
 # 44. Klasser 3
 
-Klasser är inte bara ett sätt att bunta data,
-eller ett sätt att uttrycka hur din data beter sig,
-man kan ger rätt ansvar till den rätta koden.
-Under den här lektion skapar vi en sådant klass.
+Klasser är inte bara ett sätt att bunta ihop data,
+eller ett sätt att uttrycka hur dina data beter sig:
+man kan också ge rätt ansvar till rätt kod.
+Under den här lektionen skapar vi en sådan klass.
 
-## 44.1. Att använder en `Game` klass
+## 44.1. Att använda en klass `Game`
 
-Här har vi som använder en `Game` klass:
+Här har vi kod som använder en klass `Game`:
 
 ```processing bullet_hell.pde
 Game g;
@@ -24,30 +24,30 @@ void draw()
 }
 ```
 
-Memlemsfunktionen `tick` är ett vanligt användt namn och betyder 'gör
-allt för att går till nästa bild'.
+Medlemsfunktionen `tick` är ett vanligt namn och betyder 'gör
+allt som behövs för att gå till nästa bild'.
 
 Tror du att den här koden är bra?
 
 ### 44.1. Svar
 
-Ja, vi kann absolut säga att koden är bra! Koden är bra för att
-det är klart vad hander, *även* om vi inte vet exakt vad det är.
+Ja, vi kan absolut säga att koden är bra! Koden är bra eftersom
+det är tydligt vad som händer, *även* om vi inte vet exakt hur.
 
-En sak vi kan diskutera är namnet `tick`. On dina lagmedlemmar
-inte förstå den termen, man kan absolute använda `process_frame`,
-`do_one_frame`, `go_to_next_frame`, usv.
+En sak vi kan diskutera är namnet `tick`. Om dina lagkamrater
+inte förstår den termen kan man absolut använda `process_frame`,
+`do_one_frame`, `go_to_next_frame` osv.
 
-Den enstaka 'Processing' kommando `size` är där för att den måste
-vara där av Processing.
+Det enda Processing-kommandot, `size`, finns där eftersom Processing
+kräver att det finns där.
 
-Det är ett bra ide att börjar din kod som här: den försäkrar att din
-**arkitektur** är bra. Om du börjar stort först och framför detaljerna
-till sist, blir din kod bättre att första och att felsöka.
+Det är en bra idé att börja din kod så här: det ser till att din
+**arkitektur** är bra. Om du börjar med helheten och tar detaljerna
+sist blir din kod lättare att förstå och att felsöka.
 
-## 44.2. Början av `Game` klassen
+## 44.2. Början på klassen `Game`
 
-Här har vi den första koden av `Game`:
+Här har vi den första koden för `Game`:
 
 ```processing game.pde
 class Game
@@ -73,21 +73,21 @@ class Game
 };
 ```
 
-Den rader med `TODO` ('att göra') är så kallada 'stubs' (i engelska, ingen
-svensk översättning), som betyder det är en småbörjan av arbetet på den här
-koden, men är inte klart änna. Stubs är bra för att får kod att köra,
-även om den inte är färdigt än.
+Raderna med `TODO` ('att göra') är så kallade 'stubs' (engelska, det finns ingen
+vedertagen svensk översättning), vilket betyder att arbetet med den här koden
+bara har påbörjats och inte är klart än. Stubs är bra för att få koden att köra,
+även om den inte är färdig än.
 
 Tror du att den här koden är bra?
 
 ### 44.2. Svar
 
-Ja, vi kann absolut säga att koden är bra! Koden är bra för att
-det är klart vad hander, *även* om vi inte vet exakt vad det är.
+Ja, vi kan absolut säga att koden är bra! Koden är bra eftersom
+det är tydligt vad som händer, *även* om vi inte vet exakt hur.
 
 ## 44.3. Att skapa `create_random_bullet`
 
-Funktionen `create_random_bullet` ska ser ut som här:
+Funktionen `create_random_bullet` ska se ut så här:
 
 ```processing
 Bullet create_random_bullet()
@@ -98,8 +98,8 @@ Bullet create_random_bullet()
 }
 ```
 
-Skapa en klass `Bullet`. Du får bestämma sina medlemsvariabler.
-Skapa en kula med en slumpmässigt plats och hastighet
+Skapa en klass `Bullet`. Du får själv bestämma dess medlemsvariabler.
+Skapa en kula med en slumpmässig position och hastighet
 i `create_random_bullet`.
 
 ### 44.3. Svar
@@ -127,18 +127,18 @@ Bullet create_random_bullet()
 }
 ```
 
-- koden är i en flik kallad `bullet`, dvs. i en fil kallad `bullet.pde`
-- En kula har en x-koordinat kallad `x`, y-koordinat kallad `y`,
-  en hastighet åt vänster kallad `dx` (för delta/ändring i x koordinatet)
-  och en hastighet åt nere kallad `dy` (för delta/ändring i y koordinatet)
-- klassen `Bullet` har igen konstruktor
-- `create_random_bullet` är också i filen `bullet.pde`. Det är en naturligt
-  plats för den koden, men du får har dem på en annat ställe också:
-  programmet funkar endå!
+- koden ligger i en flik som heter `bullet`, dvs. i en fil som heter `bullet.pde`
+- en kula har en x-koordinat som heter `x`, en y-koordinat som heter `y`,
+  en hastighet åt höger som heter `dx` (för delta/förändring i x-koordinaten)
+  och en hastighet nedåt som heter `dy` (för delta/förändring i y-koordinaten)
+- klassen `Bullet` har ingen konstruktor
+- `create_random_bullet` ligger också i filen `bullet.pde`. Det är en naturlig
+  plats för den koden, men du får lägga den någon annanstans också:
+  programmet funkar ändå!
 
-## 44.4. Den tuffaste medlemsfunktion
+## 44.4. Den svåraste medlemsfunktionen
 
-Den tuffaste medlemsfunktion av `Game` är
+Den svåraste medlemsfunktionen i `Game` är
 absolut `remove_bullets_that_went_off_screen`:
 
 ```processing
@@ -152,29 +152,29 @@ class Game
 };
 ```
 
-Den här medlemsfunktionen tar ur `Bullet`s från den `ArrayList`
-om dem är ur fönstret. Hur göt man detta?
+Den här medlemsfunktionen tar bort `Bullet`-objekt ur `ArrayList`en
+om de är utanför fönstret. Hur gör man det?
 
-Kolla i Processings `ArrayList` dokumentation och hittar den
-medlemsfunktionen av `ArrayList` för att tar bort en element.
+Kolla i Processings dokumentation för `ArrayList` och hitta den
+medlemsfunktion i `ArrayList` som tar bort ett element.
 
 ### 44.4. Svar
 
 På [`https://processing.org/reference/ArrayList.html`](https://processing.org/reference/ArrayList.html)
-kan du läsa att medlemsfunktionen heter `remove` och tar en ingångsargument:
-vilket ställe i `ArrayList`en.
+kan du läsa att medlemsfunktionen heter `remove` och tar ett indataargument:
+vilken plats i `ArrayList`en.
 
 ## 44.5. Är en kula i fönstret?
 
-Före vi ska radera kulor som är inte i fönstret,
-behöver vi en funktion som kan säger om en kula är i fönstret.
+Innan vi tar bort kulor som inte är i fönstret
+behöver vi en funktion som kan säga om en kula är i fönstret.
 
-Skriv en funktion kallad `is_on_screen`
-som bestämmer om att en kula är i fönstret.
+Skriv en funktion som heter `is_on_screen`
+och som avgör om en kula är i fönstret.
 
 ### 44.5. Svar
 
-Här är en av den möjliga sätt:
+Här är ett av de möjliga sätten:
 
 ```processing
 boolean is_on_screen(final Bullet b)
@@ -183,14 +183,14 @@ boolean is_on_screen(final Bullet b)
 }
 ```
 
-- `boolean` är en datatyp some är `true` eller `false`, dvs något som
-  är sant eller falskt. Om du har användt en `int` är detta gott nog
-- Att spara den kod i `bullet.pde` är smidigaste, men du kan
-  har den hör koden var som helst.
+- `boolean` är en datatyp som är `true` eller `false`, dvs. något som
+  är sant eller falskt. Om du har använt en `int` är det gott nog
+- Att spara den här koden i `bullet.pde` är smidigast, men du kan
+  ha koden var som helst.
 
-## 44.6. Att radera kulor
+## 44.6. Att ta bort kulor
 
-Här är ett **felaktig** sätt för att radera kulorna:
+Här är ett **felaktigt** sätt att ta bort kulorna:
 
 ```processing
 class Game
@@ -206,16 +206,16 @@ class Game
 };
 ```
 
-För att ser felet, använder den här kod ändå och får programmet att
-köra. Ändra `create_random_bullet` så att den också skapar kulor som är
-**ej** i fönstret.
+För att se felet, använd ändå den här koden och få programmet att
+köra. Ändra `create_random_bullet` så att den också skapar kulor som
+**inte** är i fönstret.
 
-Vilket felmeldning får du?
-Om du fär ingen, skapar mer kulor som är ej i fönstret.
+Vilket felmeddelande får du?
+Om du inte får något, skapa fler kulor som inte är i fönstret.
 
 ### 44.6. Svar
 
-Du kan vara så galen som helst med att ändra `create_random_bullet`.
+Du kan vara hur galen som helst när du ändrar `create_random_bullet`.
 Här är en möjlighet:
 
 ```processing
@@ -230,7 +230,7 @@ Bullet create_random_bullet()
 }
 ```
 
-Om du gör det så här, du får en felmeldning likadant här:
+Om du gör så här får du ett felmeddelande som liknar det här:
 
 ```processing
 IndexOutOfBoundsException: Index 2 out of bounds for length 1
@@ -238,16 +238,16 @@ IndexOutOfBoundsException: Index 2 out of bounds for length 1
 
 ## 44.7. `IndexOutOfBoundsException`
 
-Felmeldningen du just fick betyder att du har läst en element i
-`ArrayList` som inte finns.
+Felmeddelandet du just fick betyder att du har läst ett element i
+`ArrayList`en som inte finns.
 
-Hur tror du att det är möjligt? Hints: vad händer när den sista kula
-blir raderat?
+Hur tror du att det är möjligt? Tips: vad händer när den sista kulan
+tas bort?
 
 ### 44.7. Svar
 
-Det är möjligt, för att nar du raderar en kula, blir `ArrayList`en
-mindre.
+Det är möjligt eftersom `ArrayList`en blir mindre när du tar bort
+en kula.
 
 Här har vi koden igen:
 
@@ -258,25 +258,25 @@ for (int i = 0; i != bullets.size(); ++i) // NO!!!
 } 
 ```
 
-Nu ska vi gör igenom detta med antagningen att vi har bara en kula:
+Nu går vi igenom det här, med antagandet att vi bara har en kula:
 
-- Den första gång i `for` slingan, är `i` likadant `0`,
-  och `bullets.size()` lika med `1`. För att dem är olika, vi går
-  in i `for` slingan.
-- Inne i `for` slingan radera vi den första och ensta kula.
-- Nu är vi tillbaka i `for` slingan igen. `i` blir ökad met en,
+- Första gången i `for`-loopen är `i` lika med `0`,
+  och `bullets.size()` lika med `1`. Eftersom de är olika går vi
+  in i `for`-loopen.
+- Inne i `for`-loopen tar vi bort den första och enda kulan.
+- Nu är vi tillbaka i `for`-loopen igen. `i` ökas med ett,
   så `i` är nu `1`. `bullets.size()` är nu `0`.
-  För att dem är olika, vi går in i `for` slingan.
-- Ojdå, då gör vi `bullets.get(i)` med `i` lika `1` för en tomt
+  Eftersom de är olika går vi in i `for`-loopen.
+- Oj då, då gör vi `bullets.get(i)` med `i` lika med `1` för en tom
   `ArrayList`. Det är fel!
 
 ## 44.8. Slutuppgift
 
-Det finns flera lösningar för detta problem:
+Det finns flera lösningar på det här problemet:
 
-- Att använda `i < bullets.size()` istället
-- Att efter en kula har blir raderat, sänk `i` med `1`.
-- Att räkna `i` **nere**, från `bullets.size() - 1` till (och inklusive) `0`
+- Att använda `i < bullets.size()` i stället
+- Att minska `i` med `1` efter att en kula har tagits bort
+- Att räkna `i` **nedåt**, från `bullets.size() - 1` till (och med) `0`
 
-Får koden att funkar. Visar någonstant hur myket kular det finns kvar
-under loppet av programmet.
+Få koden att funka. Visa någonstans hur många kulor det finns kvar
+medan programmet kör.

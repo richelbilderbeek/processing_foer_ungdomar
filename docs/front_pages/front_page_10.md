@@ -3,7 +3,7 @@
 
 ![Bok 10](front_page_10.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|-----------------------
 37 |git 1
 38 |git 2

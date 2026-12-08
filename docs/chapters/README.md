@@ -1,12 +1,12 @@
 # Kapitel
 
-Här är alla kapitel av Processingkursen.
+Här är alla kapitel i Processingkursen.
 
 ## Processing
 
 * [Installera Processing](installera_processing/README.md)
 
-## Lektionskort 1: Graphics
+## Lektionskort 1: Grafik
 
 Kpt|Beskrivning
 ---|---------------------------------------------------------------
@@ -28,8 +28,8 @@ Kpt|Beskrivning
 12 |[`fullScreen`](12_fullScreen/README.md)
 13 |[`PImage`](13_PImage/README.md)
 14 |[Tyngdkraft](14_tyngdkraft/README.md)
-15 |[Arrays lektion 1](15_arrays_1/README.md)
-16 |[Arrays lektion 2](16_arrays_2/README.md)
+15 |[Arrayer 1](15_arrays_1/README.md)
+16 |[Arrayer 2](16_arrays_2/README.md)
 
 ## Lektionskort 2: Tekniker i datorspel
 
@@ -47,8 +47,8 @@ Kpt|Beskrivning
 24 |[3D 4: ljussättning](24_3D_4/README.md)
 .  | **Bok 7**
 25 |[Sinus och cosinus 1: graf](25_sinus_och_cosinus_1/README.md)
-26 |[Sinus och cosinus 2: ritar](26_sinus_och_cosinus_2/README.md)
-27 |[Sinus och cosinus 3: planeter](27_sinus_och_cosinus_3/README.md)
+26 |[Sinus och cosinus 2: rita](26_sinus_och_cosinus_2/README.md)
+27 |[Sinus och cosinus 3: solsystem](27_sinus_och_cosinus_3/README.md)
 28 |[Sinus och cosinus 4: skjuta](28_sinus_och_cosinus_4/README.md)
 .  | **Bok 8**
 29 |[Muspekare i fyrkant](29_muspekare_i_fyrkant/README.md)

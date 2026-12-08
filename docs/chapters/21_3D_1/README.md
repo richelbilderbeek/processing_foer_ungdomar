@@ -6,7 +6,7 @@ Under den här lektionen ska vi programmera 3D.
 
 ## 3D 1: uppgift 1
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 float x = 0;
@@ -43,7 +43,7 @@ Om man tittar noga kan man se att den vitaste delen av bollen också byter plats
 
 ## 3D 1: uppgift 2
 
-* Låt nu bollen gå längst ner till höger
+* Låt nu bollen röra sig mot det nedre högra hörnet
 * Skapa en ny variabel, till exempel `y`
 
 ![3D 1: uppgift 2](3D1_2.png)
@@ -77,10 +77,10 @@ void draw()
 
 ## 3D 1: uppgift 3
 
-* Låt nu bollen gå framåt
+* Låt nu bollen röra sig framåt
 * Skapa en ny variabel, till exempel `z`
 
-Det här kan se annorlunda ut än du förväntar dig!
+Det här kan se annorlunda ut än du väntar dig!
 
 ![3D 1: uppgift 3](3D1_3.png)
 
@@ -114,10 +114,10 @@ void draw()
 
 ## 3D 1: Slutuppgift
 
-* Gör storleken på sfären lika med `x`.
+* Gör sfärens storlek lika med `x`.
 * Ta bort `noStroke`
 
-Det här kan se annorlunda ut än du förväntar dig!
+Det här kan se annorlunda ut än du väntar dig!
 
 ![3D 1: Slutuppgift](3D1_slutuppgift.png)
 

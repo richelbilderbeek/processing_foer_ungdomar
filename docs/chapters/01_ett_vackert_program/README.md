@@ -46,12 +46,12 @@ Just nu räcker det att veta att den gör något vackert.
 
 \pagebreak
 
-## 1.2. slutuppgift
+## 1.2. Slutuppgift
 
 - Skriv av koden, precis som den ser ut, i programmet
 - Kör den här koden genom att klicka på knappen "Run"
 
-![Run knappen](processing_run.png)
+![Knappen 'Run'](processing_run.png)
 
 ![Sunglasses](EmojiSunglasses.png) | Gick det bra? Visa det för en vuxen så får du ett klistermärke!
 :-------------:|:----------------------------------------:

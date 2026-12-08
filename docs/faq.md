@@ -1,4 +1,4 @@
-# Vänliga frågor
+# Vanliga frågor
 
 ## Var kan jag hitta böckerna?
 
@@ -29,8 +29,8 @@ Upphovsrätten till dessa böcker finns på:
 (C) Richèl Bilderbeek och alla lärare och alla elever
 ```
 
-Det här är många människor, så det här häftet kommer alltid
-att förbli gratis, gratis och öppet.
+Det är många människor, så det här häftet kommer alltid
+att förbli gratis och öppet.
 
 ## Vad är licensen på bilderna?
 
@@ -41,48 +41,48 @@ Nästan alla bilderna har en
 
 Det finns några bilder som har en
 [CC-BY](https://sv.wikipedia.org/wiki/Creative_Commons#Licenser)-licens
-(eller annotlunda `BY` licenser).
-Sådana filer är märkta sådant in filnamnet (t.e.x `some_image_cc_by.png`)
-och i närmaste `README.md` har en referens till bildkällan.
+(eller andra `BY`-licenser).
+Sådana filer är märkta i filnamnet (t.ex. `some_image_cc_by.png`)
+och närmaste `README.md` har en referens till bildkällan.
 
 ## Får jag distribuera dessa böcker?
 
-Gjärna!
+Gärna!
 
 ## Hur skickar jag in ett förslag?
 
-Trevlig! Ser [hur att bidra](CONTRIBUTING.md).
+Trevligt! Se [hur du bidrar](CONTRIBUTING.md).
 
 ## Kan jag ändra dessa böcker?
 
 Ja, förutsatt att den här webbplatsen anges som källa
-och upprätthåller samma fria licens.
+och att samma fria licens behålls.
 
 ## Kan jag sälja dessa böcker?
 
-- För en vinst-drivande företag: nej
+- För ett vinstdrivande företag: nej
 - För att täcka kostnader: ja
 
 Böckerna får tryckas fritt.
-Detta ger tryckkostnader.
+Det kostar pengar att trycka dem.
 Böckerna kan säljas för dessa kostnader.
-På så sätt kan du se priset på häften som servicekostnader.
-Ingen vinst får göras på bokföringen.
+På så sätt kan du se priset på häftena som en avgift för kostnaderna.
+Ingen vinst får göras på böckerna.
 
-## Varför finns Uppsala Makerspacets logotyp på omslaget?
+## Varför finns Uppsala Makerspaces logotyp på omslaget?
 
 Dessa häften användes för första gången
-hos Uppsala Makerspace. Eftersom dem trycker häften,
-denna logotyp finns på omslaget.
+hos Uppsala Makerspace. Eftersom de trycker häftena
+finns deras logotyp på omslaget.
 
-Det är fullt möjligt att byta omslag, utan eller med annan logotyp.
+Det är fullt möjligt att byta omslag, utan logotyp eller med en annan logotyp.
 
 ## Vad är historien om kursen?
 
-Denna kurs började som en svensk översättning från en nederländskt kurs
+Denna kurs började som en svensk översättning av en nederländsk kurs,
 ['Processing voor jonge tieners'](https://github.com/richelbilderbeek/processing_voor_jonge_tieners).
-Efter den första översättningen,
-var kursen förbättrat tack vore eleverna.
+Efter den första översättningen
+har kursen förbättrats tack vare eleverna.
 
-'Arduino voor jonge tieners' var andvänd under kurser i Nederländerna
-för fler år.
+'Processing voor jonge tieners' användes på kurser i Nederländerna
+i flera år.

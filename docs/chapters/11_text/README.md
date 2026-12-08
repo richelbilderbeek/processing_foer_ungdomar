@@ -49,9 +49,9 @@ void draw()
 
 \pagebreak
 
-## Övning 2
+## `text`: uppgift 2
 
-Efter `ellips` lägg till följande rad:
+Lägg till följande rad efter `ellipse`:
 
 ```processing
 text(x, 10, 20);
@@ -94,8 +94,8 @@ void draw()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`text(100, 200, 300);`   | 'Kära dator, lägg texten `100` på skärmen med det övre vänstra hörnet `(200, 300)`
-`text("Hej", 100, 200);` | 'Kära dator, lägg texten `Hej` på skärmen med det övre vänstra hörnet `(100, 200)`
+`text(100, 200, 300);`   | 'Kära dator, skriv texten `100` på skärmen, med det övre vänstra hörnet på `(200, 300)`'
+`text("Hej", 100, 200);` | 'Kära dator, skriv texten `Hej` på skärmen, med det övre vänstra hörnet på `(100, 200)`'
 
 \pagebreak
 
@@ -146,7 +146,7 @@ void draw()
 ![`text`: uppgift 4](text_4.png)
 
 Med `fill` kan du bestämma färgen på din text.
-Ändra texten på den andra raden till grön.
+Gör texten på den andra raden grön.
 
 \pagebreak
 
@@ -191,7 +191,7 @@ void draw()
 
 Skriv ut texten "PONG" med stora bokstäver mitt på skärmen.
 Texten ska ha en slumpmässig färg.
-Använd `width` för att bestämma vart mitten på texten ska hamna.
+Använd `width` för att bestämma var mitten av texten ska hamna.
 
 \pagebreak
 
@@ -238,8 +238,8 @@ void draw()
 
 Lägg till en variabel: `studsar`,
 som räknar hur många gånger bollen har studsat.
-`studsar` har ett startvärde på noll.
-Skriv ut detta värde i fönstret med blå text.
+`studsar` har startvärdet noll.
+Skriv ut värdet i fönstret med blå text.
 
 \pagebreak
 
@@ -332,12 +332,12 @@ void draw()
 
 \pagebreak
 
-## `text`: sista uppgift
+## `text`: slutuppgift
 
-![`text`: sista uppgift](text_slutuppgift.png)
+![`text`: slutuppgift](text_slutuppgift.png)
 
-Skriv ut texten: 'Studsar:' längst upp till vänster i fönstret, med vit text.
+Skriv ut texten 'Studsar:' längst upp till vänster i fönstret, med vit text.
 Skriv ut värdet på `studsar` i vitt under det.
 Ta bort resten av texten.
-Antalet studsar ska också öka om ovalen studsar mot vänster sida av fönstret.
+Antalet studsar ska också öka när ovalen studsar mot fönstrets vänstra sida.
 

@@ -1,20 +1,20 @@
 # 45. Artwork
 
-Inte all programmerare gillar att skapa graphics
+Alla programmerare gillar inte att skapa grafik
 för sina spel.
 
-Här lära vi att använda artwork av andra.
+Här lär vi oss att använda andras grafik (på engelska: 'artwork').
 
-## 45.1. Fri artwork
+## 45.1. Gratis grafik
 
 [https://kenney.nl/](https://kenney.nl/)
-är en hemsida som har gratis artwork
-som du får använda legalt utan att nämna dem.
-Självklart, du **får** nämna dem, så att
-dina kompisar också kan hitta den här hemsida
+är en webbplats som har gratis grafik
+som du lagligt får använda utan att nämna dem.
+Du **får** förstås nämna dem, så att
+dina kompisar också kan hitta den här webbplatsen.
 
 ## 45.2. Slutuppgift
 
-Skapa en programm som använder 2D artwork av
+Skapa ett program som använder 2D-grafik från
 [https://kenney.nl/](https://kenney.nl/).
-Har en länk någonstans till var du laddade ner artworken.
+Lägg en länk någonstans till var du laddade ner grafiken.

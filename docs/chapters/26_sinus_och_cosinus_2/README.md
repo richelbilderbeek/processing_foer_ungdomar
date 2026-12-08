@@ -1,6 +1,6 @@
 # Sinus och cosinus 2: rita
 
-Under den här lektionen ska vi använda en sinus och cosinus
+Under den här lektionen ska vi använda sinus och cosinus
 för att få en måne att kretsa runt en planet.
 
 ![Spacewar](Spacewar.png)
@@ -9,7 +9,7 @@ för att få en måne att kretsa runt en planet.
 
 ## Sinus och cosinus 2: uppgift 1
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 float vinkel = 0;
@@ -36,15 +36,15 @@ Vad ser du?
 
 ![Sinus och cosinus 2: lösning 1](sinus_och_cosinus_2_1.png)
 
-Du kommer att se en kvartscirkel i det övre vänstra hörnet.
+Du ser en kvartscirkel i det övre vänstra hörnet.
 
 \pagebreak
 
-## Sinus och Cosinus 2: uppgift 2
+## Sinus och cosinus 2: uppgift 2
 
 * Flytta cirkeln till mitten
-* Gör detta genom att lägga till halva höjden med `y`
-* Gör detta genom att lägga till halva bredden med `x`.
+* Gör det genom att addera halva höjden till `y`
+* Gör det genom att addera halva bredden till `x`
 
 ![Solglasögon](EmojiSunglasses.png) | Tips: det är smart att sätta parenteser runt `height / 2`
 :-----------------:|:-----------------------------:
@@ -72,7 +72,7 @@ void draw()
 }
 ```
 
-![Solglasögon](EmojiSunglasses.png) | Fästena hjälper datorn att veta ordningen på en beräkning
+![Solglasögon](EmojiSunglasses.png) | Parenteserna hjälper datorn att veta i vilken ordning den ska räkna
 :-----------------:|:-----------------------------:
 
 ![Solglasögon](EmojiSunglasses.png) | En sinus och cosinus tillsammans kan rita en cirkel
@@ -82,7 +82,7 @@ void draw()
 
 ## Sinus och cosinus 2: uppgift 3
 
-* Rita en cirkel istället för en punkt. Cirkeln ska vara 20 pixlar bred och 20 pixlar hög
+* Rita en cirkel i stället för en punkt. Cirkeln ska vara 20 pixlar bred och 20 pixlar hög
 
 ![Sinus och cosinus 2: uppgift 3](sinus_och_cosinus_2_3.png)
 
@@ -90,7 +90,7 @@ void draw()
 
 ## Sinus och cosinus 2: lösning 3
 
-Du kommer nu att se ett mönster.
+Du ser nu ett mönster.
 
 ![Sinus och cosinus 3: uppgift 2](sinus_och_cosinus_2_3.png)
 
@@ -113,8 +113,8 @@ void draw()
 
 ## Sinus och cosinus 2: uppgift 4
 
-* Se till att bollen inte lämnar en linje längre
-* Använd en vit bakgrund för detta
+* Se till att bollen inte längre lämnar ett spår efter sig
+* Använd en vit bakgrund för det
 
 ![Sinus och cosinus 2: uppgift 4](sinus_och_cosinus_2_4.png)
 
@@ -127,8 +127,8 @@ void draw()
 ## Sinus och cosinus 2: Slutuppgift
 
 * Rita också en cirkel i mitten, med en bredd och höjd på 50 pixlar
-* Gör den rörliga cirkeln moturs
-* Se till att den rörliga cirkeln inte längre går halvvägs ut från skärmen. Gör det här,
+* Få den rörliga cirkeln att gå moturs
+* Se till att den rörliga cirkeln inte längre åker halvvägs utanför skärmen. Gör det
    genom att göra avståndet från centrum mindre
 
 ![Sinus och cosinus 2: Slutuppgift](sinus_och_cosinus_2_slutuppgift.png)

@@ -10,7 +10,7 @@ Under den här lektionen ska vi styra en prick med tangentbordet.
 
 ![Tangentbord 2: intro](tangentbord_2_intro.png)
 
-Detta är vår startkod. Skriv denna kod över:
+Det här är vår startkod. Skriv av den här koden:
 
 ```c++
 float x = 0;
@@ -48,15 +48,15 @@ void draw()
 
 Starta programmet och tryck på ADSW för att ändra riktning.
 
-![Solglasögon](EmojiSunglasses.png) | Kontrollerna är inte perfekta! Att göra detta perfekt är lite svårare
+![Solglasögon](EmojiSunglasses.png) | Kontrollerna är inte perfekta! Att göra dem perfekta är lite svårare
 :-----------------:|:-----------------------------:
 
 \pagebreak
 
 ## Tangentbord 2: Uppgift 1
 
-När spelaren till höger går ut ur bilden, se till att
-den visas till höger.
+När spelaren åker ut ur bilden till höger ska du se till att
+den dyker upp till vänster.
 
 ![Tangentbord 2: Uppgift 1](tangentbord_2_1.png)
 
@@ -103,14 +103,14 @@ void draw()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`if (x > width) x = 0`|'Bästa dator, om `x` är större än `width`, ställ `x` till `0`.'
+`if (x > width) x = 0`|'Kära dator, om `x` är större än `width`, sätt `x` till `0`.'
 
 \pagebreak
 
 ## Tangentbord 2: Uppgift 2
 
-Se till att *även* om spelaren längst upp på skärmen släcks, att
-det visas längst ner.
+Se till att spelaren, när den åker ut längst upp på skärmen, *också*
+dyker upp längst ner.
 
 ![Tangentbord 2: Uppgift 2](tangentbord_2_2.png)
 

@@ -3,7 +3,7 @@
 
 ![Bok 8](front_page_8.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|-----------------------
 29 |Muspekare i fyrkant
 30 |Muspekare i cirkel

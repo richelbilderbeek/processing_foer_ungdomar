@@ -1,9 +1,9 @@
 # `ellipse` och `background`
 
-Under den här lektionen kommer vi att lära oss hur man ritar ovaler, dvs ellipser.
+Under den här lektionen ska vi lära oss hur man ritar ovaler, dvs. ellipser.
 
 Här kan du se ett känt spel, Bubble Bobble,
-som använder mycket ovaler:
+som använder många ovaler:
 
 ![Bubble Bobble](BubbleBobble.png)
 
@@ -11,7 +11,7 @@ som använder mycket ovaler:
 
 ## `ellipse` och `background`: uppgift 1
 
-Kör den här koden
+Kör den här koden.
 
 ```processing
 float x = -50;
@@ -47,7 +47,7 @@ void draw()
 
 ![Uppgift 2](ellipse_och_background_2.png)
 
-Ändra det fjärde talet för ellipsen (50-talet),
+Ändra det fjärde talet för ellipsen (50:an),
 så att ovalen blir dubbelt så hög.
 
 \pagebreak
@@ -82,7 +82,7 @@ void draw()
 
 ![Uppgift 3](ellipse_och_background_3.png)
 
-Lägg till nedanstående rad som första rad i funktionen `draw`:
+Lägg till raden nedan som första rad i funktionen `draw`:
 
 ```c++
 background(255, 0, 0);
@@ -192,8 +192,8 @@ void draw()
 
 ![Uppgift 6](ellipse_och_background_6.png)
 
-Gör så att linjefärgen på ovalen får slumpmässiga färger: alltså att värdet på det röda, gröna och
-blåa ändrar sig slumpmässigt.
+Gör så att ovalens linjefärg blir slumpmässig: alltså att värdena för rött, grönt och
+blått ändras slumpmässigt.
 
 \pagebreak
 
@@ -224,10 +224,10 @@ void draw()
 
 \pagebreak
 
-## `ellipse` och `background`: sista uppgift
+## `ellipse` och `background`: slutuppgift
 
-![Avsluta uppdraget `ellips` och `background`](ellipse_och_background_slutuppgift.png)
+![Slutuppgift `ellipse` och `background`](ellipse_och_background_slutuppgift.png)
 
 Gör nu ovalen helt rund, med samma höjd som fönstret, magentafärgad och med en röd kant.
 Bakgrunden ska vara orange (orange är helt rött, halvt grönt och inget blått).
-Och det får inte finnas några utritade spår efter gamla ovaler, bara den nya ska synas.
+Och det får inte finnas några spår kvar av gamla ovaler, bara den nya ska synas.

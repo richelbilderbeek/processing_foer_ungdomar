@@ -1,12 +1,12 @@
 # 36. Funktioner 2
 
 Funktioner hjälper en programmerare att uttrycka sina tankar bättre:
-istället av göra samma sak med felmeldningen överallt, kan man göra
+i stället för att göra samma sak med felmeddelanden överallt kan man göra
 det med en funktion.
 
 ## 36.1. En `String`
 
-En `String` är en datatype för text, dvz ingen, ett, eller fler karaktär.
+En `String` är en datatyp för text, dvs. inga, ett eller flera tecken.
 
 Kolla på och kör följande kod. Kan du förstå vad allt betyder?
 
@@ -28,19 +28,19 @@ void draw() { }
 
 Här ser vi några saker:
 
-- `draw` är en funktion som gör inget. Dät är fint: vi vill bara göra något
+- `draw` är en funktion som inte gör något. Det är bra: vi vill bara göra något
   en gång.
-- Nyckelordet `final` dyker upp. `final` betyder att värdet av variabeln kan
-  inte andras efter variablen fick den värde. Om du kan använda `final`,
-  så göt detta!
-- Vi använder tre `String`. Värdet av en `String` är mellan dubbla
+- Nyckelordet `final` dyker upp. `final` betyder att variabelns värde inte kan
+  ändras efter att variabeln har fått sitt värde. Om du kan använda `final`,
+  så gör det!
+- Vi använder tre `String`. Värdet på en `String` står mellan dubbla
   citattecken (`"`).
-- Vi använda ett plus tecken (`+`) att koppla ihop fler `String`s,
-  så att dem blir ett ord
-- Vi använder en funktion som heter `println`, som skriver i konsoln
-  ('Console', längst nere) av Processing
+- Vi använder ett plustecken (`+`) för att koppla ihop flera `String`,
+  så att de blir ett ord
+- Vi använder en funktion som heter `println`, som skriver i Processings konsol
+  ('Console', längst ner)
 
-![`println` skrivar i konsoln av Processing](println_hello_world.png)
+![`println` skriver i Processings konsol](println_hello_world.png)
 
 \pagebreak
 
@@ -58,37 +58,37 @@ void show(final String text)
 Här ser vi några saker:
 
 - Funktionen heter `show`
-- Mellan rundparenteser (`(` och `)`) finns **argumenter**
-  som går inne i funktionen. I den här fall är det ett argument,
-  av datatyp `String`. På grund av `final` kan värdet inte blir ändrat.
-- Mellan måsvingar (`{` och `}`) finns **funktionskroppen**
-  och där blir inmatningen `text` använt: den blir skickad till `println`.
+- Mellan de runda parenteserna (`(` och `)`) står **argumenten**
+  som går in i funktionen. I det här fallet är det ett argument,
+  av datatypen `String`. På grund av `final` kan värdet inte ändras.
+- Mellan måsvingarna (`{` och `}`) står **funktionskroppen**,
+  och där används indata `text`: den skickas till `println`.
 
 \pagebreak
 
-Det är hjälpsams att ser en funktion som den här tva cartoonerna här
-nere. Först, en funktion utifrån är likadant en låda med ett
-namn (i den här fall `show`), ett ingångshål från ovan sida, och
-ett utgångshål på nere sida:
+Det är bra att tänka sig en funktion som de två teckningarna här
+nedanför. Först, en funktion utifrån är som en låda med ett
+namn (i det här fallet `show`), ett ingångshål på ovansidan och
+ett utgångshål på undersidan:
 
 ![En funktion utifrån](show_function_outside.png)
 
 \pagebreak
 
-Inne i funktion lever en lille gubbe som gör saker.
-Gubben har ett namn för saker som kommer in i ingångshålet,
-`text` i den här fall.
-Gubben vet var utgångshålen är, men i den här fall blir den inte användt.
+Inne i funktionen bor en liten gubbe som gör saker.
+Gubben har ett namn på det som kommer in genom ingångshålet,
+i det här fallet `text`.
+Gubben vet var utgångshålet är, men i det här fallet används det inte.
 
 ![En funktion inifrån](show_function_inside.png)
 
-Detta är hela gubbens värld. Tekniskts heter detta att
-funktionsargumenter har ett lokalt omfång (engelska: 'local scope'):
-dem bara är kända som detta inom funktionen.
+Det här är hela gubbens värld. Tekniskt sett kallas det att
+funktionsargument har ett lokalt omfång (engelska: 'local scope'):
+de är bara kända inuti funktionen.
 
-Skapa ett nytt funktion som heter `show_error`.
-Om du ger funktion en `String`, visar den `ERROR:` och
-värdet av `String`en. Test funktion med att använda den i din kod.
+Skapa en ny funktion som heter `show_error`.
+Om du ger funktionen en `String` visar den `ERROR:` och
+värdet på `String`en. Testa funktionen genom att använda den i din kod.
 
 \pagebreak
 
@@ -110,17 +110,17 @@ void setup()
 void draw() { }
 ```
 
-Här, `show_error` kallar `String`en `e`. Du får kallar den hur som helst.
-Man kan säga att `e` är för kort, och man föredra `error_message` istället.
-Också `text` eller `s` ('en `String`')
-funkar bra som namn av funktionsargumentet.
+Här kallar `show_error` `String`en för `e`. Du får kalla den vad du vill.
+Man kan tycka att `e` är för kort och hellre använda `error_message`.
+Även `text` eller `s` ('en `String`')
+funkar bra som namn på funktionsargumentet.
 
 ## 36.3. `exit`
 
-Vär funktion är inte helt nyttigt för felsökningen: den bör stänga av
-programmet när något fel händer.
+Vår funktion är inte så användbar för felsökning: den borde stänga av
+programmet när något går fel.
 
-Lägg till den här rad inom funktionskroppen av `show_error`:
+Lägg till den här raden i funktionskroppen för `show_error`:
 
 ```processing
 exit();
@@ -130,7 +130,7 @@ Vad tror du att `exit` gör? Vad händer?
 
 \pagebreak
 
-### 36.4. Svar
+### 36.3. Svar
 
 `show_error` blir:
 
@@ -142,11 +142,11 @@ void show_error(final String e)
 }
 ```
 
-Du kan ser att `exit` stänger av programmet.
-I vår fall säger programmet en felmeldning och stänger av programmet.
-Det ska hjälper oss med felsökning!
+Du ser att `exit` stänger av programmet.
+I vårt fall visar programmet ett felmeddelande och stänger sedan av sig.
+Det hjälper oss med felsökningen!
 
-## 36.5. Felsökning
+## 36.4. Felsökning
 
 Här har vi ett bekant program, nu med felsökning:
 
@@ -181,11 +181,11 @@ void draw()
 }
 ```
 
-Den här stil är kallad 'att programmera defensivt': du, som programmerare,
-vet att du är felaktig, och du hjälper dig själva med dina fel.
+Den här stilen kallas 'defensiv programmering': du som programmerare
+vet att du gör fel ibland, och du hjälper dig själv med dina fel.
 
 ## 36.5. Slutuppgift
 
-Tar en spel av dig själva och lägg till funktionen `show_error`
-och användt den på ett nyttigt sät åtminstone fem gånger.
+Ta ett eget spel och lägg till funktionen `show_error`
+och använd den på ett användbart sätt minst fem gånger.
 

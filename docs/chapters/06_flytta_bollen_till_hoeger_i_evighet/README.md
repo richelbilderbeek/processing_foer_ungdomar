@@ -11,9 +11,9 @@ Du kan (nästan) inte programmera utan `if`-satser.
 
 ## 6.1. Intro
 
-![Låt bollen åka höger](flytta_bollen_till_hoeger_i_evigheten_intro.png)
+![Låt bollen åka åt höger](flytta_bollen_till_hoeger_i_evigheten_intro.png)
 
-Detta är en boll som åker åt höger:
+Det här är en boll som åker åt höger:
 
 ```processing
 float x = 50;
@@ -34,10 +34,10 @@ Nackdel: bollen återvänder aldrig till fönstret.
 
 \pagebreak
 
-Vi vill kunna säga, "Kära dator, **om** bollen är för långt bort åt höger,
+Vi vill kunna säga: 'Kära dator, **om** bollen är för långt bort åt höger,
 ska du teleportera bollen till vänster'. `if` är engelska för 'om'.
 
-Så det här kan bli:
+Det kan bli så här:
 
 ```processing
 if (x > 200)
@@ -47,10 +47,10 @@ if (x > 200)
 ```
 
 Tecknet `>` betyder 'större än'.
-Mer exakt blir det: "Kära dator, **om** `x` är större än `200`,
-sätt `x` till `100`. `if` är engelska för 'om'.
+Mer exakt blir det: 'Kära dator, **om** `x` är större än `200`,
+sätt `x` till `100`'. `if` är engelska för 'om'.
 
-![Ett `om`](flytta_bollen_till_hoeger_i_evigheten_if.png)
+![Ett `if`](flytta_bollen_till_hoeger_i_evigheten_if.png)
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
@@ -63,8 +63,8 @@ sätt `x` till `100`. `if` är engelska för 'om'.
 
 ![Uppgift 1](flytta_bollen_till_hoeger_i_evigheten_1.png)
 
-Skriv `if` inuti programmets kod.
-Skriv `if` i slutet av `draw`, före den avslutande måsvingen (`}`).
+Skriv en `if`-sats i programmets kod.
+Skriv `if`-satsen i slutet av `draw`, före den avslutande måsvingen (`}`).
 
 \pagebreak
 
@@ -132,7 +132,7 @@ void draw()
 ![Uppgift 3](flytta_bollen_till_hoeger_i_evigheten_3.png)
 
 Se till att bollen åker hela vägen till höger
-innan den hoppar till vänster sida av fönstret
+innan den hoppar till fönstrets vänstra sida.
 
 \pagebreak
 
@@ -169,7 +169,7 @@ så ska nu bollen byta håll.
 
 Vi ska nu programmera en boll som åker åt vänster i all evighet.
 
-Det du behöver titta på nu är `if`-uttalandet för att kunna avgöra när `x` är för litet:
+Det du behöver titta på nu är `if`-satsen, för att kunna avgöra när `x` är för litet:
 
 ```processing
 if (x < 100)
@@ -178,12 +178,12 @@ if (x < 100)
 }
 ```
 
-Med detta säger du: 'Kära dator, om `x` är mindre än (`<`) hundra,
+Med det här säger du: 'Kära dator, om `x` är mindre än (`<`) hundra,
 sätt `x` till femhundra istället'.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-----------------:|:-----------------------------:
-`if (x < 100) {}` | 'Kära dator, om' x 'är mindre än 100, gör det som står innanför måsvingarna.'
+`if (x < 100) {}` | 'Kära dator, om `x` är mindre än 100, gör det som står inom måsvingarna.'
 
 \pagebreak
 
@@ -199,7 +199,7 @@ Gör en boll som åker åt vänster i all evighet:
 
 ### 6.5. Svar
 
-Detta är en evighetsboll som åker åt vänster:
+Det här är en evighetsboll som åker åt vänster:
 
 ```processing
 float x = 650;
@@ -224,7 +224,7 @@ void draw()
 :-----------------:|:-----------------------------:
 `x = x - 1` | 'Kära dator, minska `x` med ett.'
 `x -= 1` | 'Kära dator, minska `x` med ett.'
-`x-` | 'Kära dator, minska `x` med ett.'
+`x--` | 'Kära dator, minska `x` med ett.'
 `--x` | 'Kära dator, minska `x` med ett.'
 
 \pagebreak
@@ -240,7 +240,7 @@ Skriv ett program där en boll åker neråt i all evighet:
 
 - gör skärmen 300 pixlar bred och 200 pixlar hög
 - använd en variabel som heter 'y'
-- ersätt koden `ellips (x, 50, 100, 100)` med `ellipse (50, y, 100, 100)`
+- ersätt koden `ellipse(x, 50, 100, 100)` med `ellipse(50, y, 100, 100)`
 - om bollen åker neråt och utanför fönstret så måste bollen börja om uppifrån igen
 
 \pagebreak
@@ -274,13 +274,13 @@ Oj, nu när vi har skapat en variabel `x` och en variabel `y`, låt oss använda
 
 När vi slår ihop kod gäller följande regler:
 
-- allt som finns ovanför `setup` -funktionen ska vara kvar där
-- allt som finns inuti `setup`-funktionen måste vara kvar inuti `setup`-funktionen
+- allt som finns ovanför funktionen `setup` ska vara kvar där
+- allt som finns inuti funktionen `setup` måste vara kvar inuti funktionen `setup`
 - allt som finns inuti funktionen `draw` måste vara kvar inuti funktionen `draw`
 
 ![Uppgift 6](flytta_bollen_till_hoeger_i_evigheten_6.png)
 
-- Slå ihop koden för "Låt bollen åka åt höger i all evighet" med "Låt bollen åka neråt i all evighet"
+- Slå ihop koden för 'Låt bollen åka åt höger i all evighet' med 'Låt bollen åka neråt i all evighet'
 - Ändra koden så att bollen också åker neråt
 
 \pagebreak
@@ -316,7 +316,7 @@ void draw()
 
 ## 6.8. Slutuppgift
 
-![slutuppgift 'Låt bollen åka åt höger i all evighet'](flytta_bollen_till_hoeger_i_evigheten_slutuppgift.png)
+![Slutuppgift 'Låt bollen åka åt höger i all evighet'](flytta_bollen_till_hoeger_i_evigheten_slutuppgift.png)
 
 Låt nu bollen åka snett neråt vänster i all evighet.
 

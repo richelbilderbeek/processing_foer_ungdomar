@@ -4,25 +4,25 @@
 
 Här är stegen för att installera Processing:
 
-  1. I din webbläsare, sök på 'Download Processing'
+  1. Sök på 'Download Processing' i din webbläsare
   2. Välj `https://processing.org/download`
   3. Klicka på 'Windows 64 bit'
   4. Ladda ner filen till din dator
   5. Spara filen i din favoritmapp, till exempel 'Mina dokument'
   6. Vänta tills filen är nedladdad
-  7. Går till mappen var Processing är nedladdat
+  7. Gå till mappen där Processing har laddats ner
   8. Packa upp filen
   9. Högerklicka på zip-filen
   10. Välj 'Extrahera alla'
-  11. Klicka på Processing
+  11. Dubbelklicka på Processing
   12. Bonus: gör en genväg till filen och lägg den på skrivbordet
 
 Här under kan du läsa en mer detaljerad beskrivning av stegen ovan.
 
 
-## 1. I webbläsare, sök på 'Download Processing'
+## 1. Sök på 'Download Processing' i webbläsaren
 
-I din webbläsare, sök på 'Download Processing'
+Sök på 'Download Processing' i din webbläsare
 (som är engelska för 'Ladda ner Processing').
 
 ![Sök på 'Download Processing'](installera_processing_1.png)
@@ -37,16 +37,16 @@ Bland sökresultaten hittar du rätt sida med ovanstående webbadress.
 
 Välj ditt operativsystem.
 Antagligen har du Windows.
-Har du Mac eller Linux, klicka på det istället.
+Har du Mac eller Linux klickar du på det i stället.
 
 ![Klicka på 'Windows 64 bit'](installera_processing_3.png)
 
-## 4. Ladda ner filen på din dator
+## 4. Ladda ner filen till din dator
 
 Efter att du har valt rätt version,
 spara filen (öppna inte filen!).
 
-![Ladda ner filen på din dator](installera_processing_4.png)
+![Ladda ner filen till din dator](installera_processing_4.png)
 
 ## 5. Spara filen i din favoritmapp, till exempel 'Mina dokument'
 
@@ -62,18 +62,18 @@ Det tar lite tid innan filen har laddats ner. Vänta tills klockan är klar. :-)
 
 ![Vänta tills filen är nedladdad](installera_processing_6.png)
 
-## 7. Åka till mappen var Processing är nedladdat
+## 7. Gå till mappen där Processing har laddats ner
 
-Åka till mappen var Processing är nedladdat.
-Det är ofta en map namet 'Downloads'.
+Gå till mappen där Processing har laddats ner.
+Det är ofta en mapp som heter 'Downloads'.
 
-![Åka till mappen var Processing är nedladdat](installera_processing_7.png)
+![Gå till mappen där Processing har laddats ner](installera_processing_7.png)
 
 ## 8. Packa upp filen
 
 Den nedladdade filen är en zip-fil.
 En zip-fil är en samling av flera filer.
-För att kunna använda Processing, måsta du packa upp filen (att starta
+För att kunna använda Processing måste du packa upp filen (att starta
 Processing här funkar inte).
 Zip-filen har ett namn som börjar med 'processing-'.
 

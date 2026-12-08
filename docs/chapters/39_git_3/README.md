@@ -1,8 +1,8 @@
 # git 3
 
-Du behöver en andra programmerare för den här uppgift.
+Du behöver en andra programmerare för den här uppgiften.
 
-Gör slutuppgiften av [kapitel 'Fairtytale on `main`'](https://richelbilderbeek.github.io/git_for_youngsters/chapters/fairytale_on_main/)
-av ['git for youngsters' kursen](https://richelbilderbeek.github.io/git_for_youngsters/).
-Efter det, visar till en lärare att ni skapar en 'merge conflict':
-er både måste kunna orsakar en.
+Gör slutuppgiften i [kapitlet 'Fairytale on `main`'](https://richelbilderbeek.github.io/git_for_youngsters/chapters/fairytale_on_main/)
+i [kursen 'git for youngsters'](https://richelbilderbeek.github.io/git_for_youngsters/).
+Visa sedan en lärare att ni kan skapa en 'merge conflict':
+ni måste båda kunna orsaka en.

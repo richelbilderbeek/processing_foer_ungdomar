@@ -3,7 +3,7 @@
 
 ![Bok 3](front_page_3.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|---
  8 |Bollen som studsar horisontellt
  9 |`ellipse` och `background`

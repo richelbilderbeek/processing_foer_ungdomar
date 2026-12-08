@@ -1,12 +1,12 @@
-# 3D Lektion 3: klotet och kuben
+# 3D-lektion 3: klotet och kuben
 
-Under den här lektionen ska vi göra en 3D-kula och kub-rörelse.
+Under den här lektionen ska vi få en kula och en kub att röra sig i 3D.
 
 \pagebreak
 
 ## 3D 3: uppgift 1
 
-Skriv denna kod över:
+Skriv av den här koden:
 
 ```processing
 float x1 = 0;
@@ -42,13 +42,13 @@ Vad ser du?
 
 ![3D 3: lösning 1](3D3_1.png)
 
-Du ser en kub och en boll som står stilla
+Du ser en kub och en boll som står stilla.
 \pagebreak
 
 ## 3D 3: uppgift 2
 
-* Se till att kuben nu också kan gå upp och ner, med tangenterna `w` och `s`
-* Skapa en ny variabel, t.ex. "y1", med initialvärdet "höjd / 2".
+* Se till att kuben nu också kan röra sig upp och ner, med tangenterna `w` och `s`
+* Skapa en ny variabel, t.ex. `y1`, med startvärdet `height / 2`.
 
 ![3D 3: uppgift 2](3D3_2.png)
 
@@ -94,7 +94,7 @@ void draw()
 
 ## 3D 3: Slutuppgift
 
-* Låt nu också bollen gå fram och tillbaka med tangenterna `i` och `k`
-* Skapa en ny variabel, t.ex. "y2", med initialvärdet "höjd / 2".
+* Låt nu också bollen röra sig upp och ner med tangenterna `i` och `k`
+* Skapa en ny variabel, t.ex. `y2`, med startvärdet `height / 2`.
 
 ![3D 3: uppgift 3](3D3_slutuppgift.png)
