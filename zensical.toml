@@ -4,6 +4,7 @@
 site_name = "Processing för ungdomar"
 site_url = "https://richelbilderbeek.github.io/processing_foer_ungdomar/"
 repo_url = "https://github.com/richelbilderbeek/processing_foer_ungdomar"
+repo_name = "richelbilderbeek/processing_foer_ungdomar"
 edit_uri = "blob/main/docs/"
 
 nav = [
@@ -71,9 +72,13 @@ scripts/build/*.md
 """
 
 [project.theme]
+# Overrides of the theme, e.g. the 404 page
+custom_dir = "overrides"
 language = "sv"
 logo = "logos/processing4_logo.png"
-
+favicon = "logos/processing4_logo.png"
+font.text = "Lato"
+font.code = "JetBrains Mono"
 features = [
   "toc.integrate",
   "navigation.tabs",
@@ -82,45 +87,49 @@ features = [
   "navigation.path",
   "navigation.footer",
   "navigation.expand",
+  "navigation.top",
   "search.share",
   "search.suggest",
+  "search.highlight",
   "content.code.annotate",
   "content.code.copy",
   "content.tabs.link",
   "content.action.edit",
-  "content.action.view"
+  "content.action.view",
 ]
 
-[project.theme.font]
-text = "Lato"
-code = "JetBrains Mono"
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "blue"
+toggle.icon = "lucide/sun"
+toggle.name = "Byt till mörkt läge"
 
-[project.theme.palette]
-primary = "darkblue"
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "blue"
+toggle.icon = "lucide/moon"
+toggle.name = "Byt till ljust läge"
 
-[project.markdown_extensions.toc]
-toc_depth = 2
-permalink = true
-permalink_title = "Anchor link to this section for reference"
-[project.markdown_extensions.admonition]
-[project.markdown_extensions.tables]
-[project.markdown_extensions.attr_list]
-[project.markdown_extensions.footnotes]
-[project.markdown_extensions.pymdownx.details]
-[project.markdown_extensions.pymdownx.tabbed]
-alternate_style = true
-[project.markdown_extensions.pymdownx.highlight]
-anchor_linenums = true
-[project.markdown_extensions.pymdownx.inlinehilite]
-[project.markdown_extensions.pymdownx.snippets]
-[project.markdown_extensions.pymdownx.superfences]
-custom_fences = [
-  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+[project.markdown_extensions]
+toc.toc_depth = 2
+toc.permalink = true
+toc.permalink_title = "Ankarlänk till detta avsnitt"
+admonition = {}
+tables = {}
+attr_list = {}
+footnotes = {}
+md_in_html = {}
+pymdownx.details = {}
+pymdownx.tabbed.alternate_style = true
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.snippets = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
 ]
-[project.markdown_extensions.pymdownx.keys]
-[project.markdown_extensions.md_in_html]
-[project.markdown_extensions.pymdownx.emoji]
-emoji_index = "zensical.extensions.emoji.twemoji"
-emoji_generator = "zensical.extensions.emoji.to_svg"
-[project.markdown_extensions.pymdownx.tasklist]
-custom_checkbox = true
+pymdownx.keys = {}
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.tasklist.custom_checkbox = true
