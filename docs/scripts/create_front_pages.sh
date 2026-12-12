@@ -15,14 +15,14 @@ fi
 cp ../front_pages/*.* "${build_folder}"
 cd "${build_folder}" || exit 42
 
-#pandoc front_page_1.md -o ../../books/book_front_page_1.pdf
-#pandoc front_page_2.md -o ../../books/book_front_page_2.pdf
-#pandoc front_page_3.md -o ../../books/book_front_page_3.pdf
-#pandoc front_page_4.md -o ../../books/book_front_page_4.pdf
-#pandoc front_page_5.md -o ../../books/book_front_page_5.pdf
-#pandoc front_page_6.md -o ../../books/book_front_page_6.pdf
-#pandoc front_page_7.md -o ../../books/book_front_page_7.pdf
-#pandoc front_page_8.md -o ../../books/book_front_page_8.pdf
-#pandoc front_page_9.md -o ../../books/book_front_page_9.pdf
-pandoc front_page_10.md -o ../../books/book_front_page_10.pdf
+pandoc front_page_1.md -o ../../books/book_front_page_1.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_2.md -o ../../books/book_front_page_2.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_3.md -o ../../books/book_front_page_3.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_4.md -o ../../books/book_front_page_4.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_5.md -o ../../books/book_front_page_5.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_6.md -o ../../books/book_front_page_6.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_7.md -o ../../books/book_front_page_7.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_8.md -o ../../books/book_front_page_8.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_9.md -o ../../books/book_front_page_9.pdf --include-in-header=../front_page_header.tex
+pandoc front_page_10.md -o ../../books/book_front_page_10.pdf --include-in-header=../front_page_header.tex
 
