@@ -15,6 +15,10 @@ fi
 cp ../front_pages/*.* "${build_folder}"
 cd "${build_folder}" || exit 42
 
+# Add today's date to the subtitle, e.g. '# Bok 1' becomes '# Bok 1, 2026-12-12'
+today=$(date +%Y-%m-%d)
+sed -i "s/^# Bok \([0-9]\+\)$/# Bok \1, ${today}/" front_page_*.md
+
 pandoc front_page_1.md -o ../../books/book_front_page_1.pdf --include-in-header=../front_page_header.tex
 pandoc front_page_2.md -o ../../books/book_front_page_2.pdf --include-in-header=../front_page_header.tex
 pandoc front_page_3.md -o ../../books/book_front_page_3.pdf --include-in-header=../front_page_header.tex

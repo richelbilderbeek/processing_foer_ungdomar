@@ -1,4 +1,4 @@
-![Boek 8: botsen](Voorpagina8.png)
+![Boek 8: botsen](old_front_page_8.png)
 
 `#`|Omschrijving
 ---|---

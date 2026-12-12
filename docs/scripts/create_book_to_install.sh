@@ -28,12 +28,12 @@ cd "${build_folder}" || exit 42
 } >> README.md
 
 pandoc README.md -o book.pdf --toc --toc-depth=1 --highlight-style=tango -V geometry:margin=0.5in
-cp book.pdf ../../books/book_installera_without_front_page.pdf
+cp book.pdf ../../books/book_to_install_without_front_page.pdf
 
 cd ../../books || exit 43
-pdfunite book_front_page_1.pdf book_installera_without_front_page.pdf book_installera.pdf
+pdfunite book_front_page_1.pdf book_to_install_without_front_page.pdf book_to_install.pdf
 
 # Make booklet
-bookletimposer -a book_installera.pdf -o booklet_installera.pdf
+bookletimposer -a book_to_install.pdf -o booklet_to_install.pdf
 
-rm book_installera_without_front_page.pdf
+rm book_to_install_without_front_page.pdf
