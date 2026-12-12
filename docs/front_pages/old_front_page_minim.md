@@ -1,4 +1,4 @@
-![Boek Minim](VoorpaginaMinim.png)
+![Boek Minim](old_front_page_minim.png)
 
 `#`|Omschrijving
 ---|---
