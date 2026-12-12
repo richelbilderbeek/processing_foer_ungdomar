@@ -18,5 +18,6 @@ Name                                                      |Description
 [create_book_7.sh](create_book_7.sh)                      |Creates book 7
 [create_book_8.sh](create_book_8.sh)                      |Creates book 8
 [create_front_pages.sh](create_front_pages.sh)            |Creates the front pages
+[find_books_to_build.sh](find_books_to_build.sh)            |Finds the books to build again, used by CI
 
 <!-- markdownlint-enable MD013 -->

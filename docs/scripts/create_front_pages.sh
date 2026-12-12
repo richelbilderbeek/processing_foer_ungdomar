@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Concatenate all Markdown files first, convert those to one PDF
+# Create the front pages of the books
 
 build_folder=build
 
@@ -34,14 +34,16 @@ EOF_HEADER
 today=$(date +%Y-%m-%d)
 sed -i "s/^# Bok \([0-9]\+\)$/# Bok \1, ${today}/" front_page_*.md
 
-pandoc front_page_1.md -o ../../books/book_front_page_1.pdf --include-in-header=front_page_header.tex
-pandoc front_page_2.md -o ../../books/book_front_page_2.pdf --include-in-header=front_page_header.tex
-pandoc front_page_3.md -o ../../books/book_front_page_3.pdf --include-in-header=front_page_header.tex
-pandoc front_page_4.md -o ../../books/book_front_page_4.pdf --include-in-header=front_page_header.tex
-pandoc front_page_5.md -o ../../books/book_front_page_5.pdf --include-in-header=front_page_header.tex
-pandoc front_page_6.md -o ../../books/book_front_page_6.pdf --include-in-header=front_page_header.tex
-pandoc front_page_7.md -o ../../books/book_front_page_7.pdf --include-in-header=front_page_header.tex
-pandoc front_page_8.md -o ../../books/book_front_page_8.pdf --include-in-header=front_page_header.tex
-pandoc front_page_9.md -o ../../books/book_front_page_9.pdf --include-in-header=front_page_header.tex
-pandoc front_page_10.md -o ../../books/book_front_page_10.pdf --include-in-header=front_page_header.tex
+# Create the front pages of the books given as arguments,
+# e.g. './create_front_pages.sh 1 3' creates the front pages of books 1 and 3.
+# Without arguments, all front pages are created.
+if [ $# -eq 0 ]; then
+  book_numbers=$(seq 1 10)
+else
+  book_numbers="$*"
+fi
+
+for book_number in ${book_numbers}; do
+  pandoc "front_page_${book_number}.md" -o "../../books/book_front_page_${book_number}.pdf" --include-in-header=front_page_header.tex || exit 43
+done
 
