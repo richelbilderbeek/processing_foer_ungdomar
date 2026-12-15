@@ -7,6 +7,11 @@ repo_url = "https://github.com/richelbilderbeek/processing_foer_ungdomar"
 repo_name = "richelbilderbeek/processing_foer_ungdomar"
 edit_uri = "blob/main/docs/"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 nav = [
   { "Välkommen" = "README.md" },
   { "Kapitel" = "chapters/README.md" },
