@@ -156,6 +156,16 @@
   border-top: 3px solid var(--processing-blue);
 }
 
+/* White letters on the dark header and tabs */
+.md-header,
+.md-header .md-header__title,
+.md-header .md-header__button,
+.md-header .md-source,
+.md-tabs,
+.md-tabs__link {
+  color: #fff;
+}
+
 /* Respect users that do not want moving things */
 @media (prefers-reduced-motion: reduce) {
   .md-header__title .md-header__topic:first-child .md-ellipsis::after { animation: none; }
