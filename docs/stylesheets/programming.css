@@ -1,0 +1,162 @@
+/*
+ * Programming theme for the Processing för ungdomar website.
+ *
+ * Ideas used:
+ *  - Colours: the blue of the Processing 4 editor
+ *  - Header: the Processing editor toolbar, with a blinking text cursor
+ *    after the site name
+ *  - Content: an editor with a line number gutter on the left
+ *  - Headings: code comments and Processing functions,
+ *    e.g. '// ' and 'void ...() {'
+ */
+
+:root {
+  --processing-blue: #1f34ab;
+  --processing-blue-dark: #0f1c6b;
+  --processing-blue-light: #3b5bdb;
+  --editor-gutter: rgba(31, 52, 171, 0.05);
+  --editor-gutter-line: rgba(31, 52, 171, 0.18);
+  --code-line: rgba(0, 0, 0, 0.025);
+  --comment-grey: #6a737d;
+  --keyword-orange: #e2661a;
+  --function-green: #33997e;
+}
+
+[data-md-color-scheme="slate"] {
+  --editor-gutter: rgba(120, 150, 255, 0.05);
+  --editor-gutter-line: rgba(120, 150, 255, 0.2);
+  --code-line: rgba(255, 255, 255, 0.02);
+  --comment-grey: #9aa4ae;
+}
+
+/* Colours used by the theme itself */
+[data-md-color-scheme="default"],
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: var(--processing-blue);
+  --md-primary-fg-color--light: var(--processing-blue-light);
+  --md-primary-fg-color--dark: var(--processing-blue-dark);
+  --md-accent-fg-color: var(--keyword-orange);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #8ea6ff;
+}
+
+/* Header: the editor toolbar */
+.md-header {
+  background: linear-gradient(to bottom, var(--processing-blue), var(--processing-blue-dark));
+}
+
+/* Site name in a monospace font, followed by a blinking text cursor */
+.md-header__title .md-header__topic:first-child .md-ellipsis {
+  font-family: var(--md-code-font-family), monospace;
+}
+
+.md-header__title .md-header__topic:first-child .md-ellipsis::after {
+  content: "▌";
+  margin-left: 0.1em;
+  animation: blink-text-cursor 1.06s steps(1) infinite;
+}
+
+@keyframes blink-text-cursor {
+  50% { opacity: 0; }
+}
+
+/* Tabs: the editor's file tabs */
+.md-tabs {
+  background-color: var(--processing-blue-dark);
+}
+
+.md-tabs__item--active {
+  background-color: var(--md-default-bg-color);
+  border-radius: 6px 6px 0 0;
+}
+
+.md-tabs__item--active .md-tabs__link {
+  color: var(--md-default-fg-color);
+  opacity: 1;
+}
+
+.md-tabs__link {
+  font-family: var(--md-code-font-family), monospace;
+}
+
+/* Content: an editor with a line number gutter on the left
+   and very faint lines, like rows of code */
+.md-main {
+  background-image:
+    linear-gradient(90deg, var(--editor-gutter) 0 2.5rem, var(--editor-gutter-line) 2.5rem calc(2.5rem + 1px), transparent calc(2.5rem + 1px)),
+    linear-gradient(var(--code-line) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 1.4rem;
+}
+
+/* h1: a code comment block above it, a closing line below */
+.md-typeset h1 {
+  font-weight: 700;
+}
+
+.md-typeset h1::before {
+  content: "/* ";
+  font-family: var(--md-code-font-family), monospace;
+  color: var(--comment-grey);
+  font-weight: 400;
+}
+
+.md-typeset h1::after {
+  content: " */";
+  font-family: var(--md-code-font-family), monospace;
+  color: var(--comment-grey);
+  font-weight: 400;
+}
+
+/* h2: a Processing function, like 'void setup() {' */
+.md-typeset h2::before {
+  content: "void ";
+  font-family: var(--md-code-font-family), monospace;
+  color: var(--keyword-orange);
+  font-weight: 400;
+}
+
+.md-typeset h2::after {
+  content: "() {";
+  font-family: var(--md-code-font-family), monospace;
+  color: var(--comment-grey);
+  font-weight: 400;
+}
+
+/* h3: a one-line comment */
+.md-typeset h3::before {
+  content: "// ";
+  font-family: var(--md-code-font-family), monospace;
+  color: var(--function-green);
+  font-weight: 400;
+}
+
+/* The permalink anchor must stay visible after the added text */
+.md-typeset h2 .headerlink,
+.md-typeset h3 .headerlink {
+  margin-left: 0.3em;
+}
+
+/* Code blocks: the editor itself */
+.md-typeset pre > code {
+  border-left: 4px solid var(--processing-blue);
+}
+
+/* Images: a sketch window */
+.md-typeset img:not(.twemoji):not([src*="logo"]):not(a img) {
+  border-radius: 4px;
+  border-top: 18px solid var(--processing-blue);
+  box-shadow: 0 0 0 1px var(--processing-blue), 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Footer: the editor's console */
+.md-footer {
+  background-color: #1c1c1c;
+  border-top: 3px solid var(--processing-blue);
+}
+
+/* Respect users that do not want moving things */
+@media (prefers-reduced-motion: reduce) {
+  .md-header__title .md-header__topic:first-child .md-ellipsis::after { animation: none; }
+}

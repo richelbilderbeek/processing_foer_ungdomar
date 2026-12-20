@@ -12,6 +12,11 @@ extra_javascript = [
   "javascripts/goatcounter.js",
 ]
 
+# Programming theme, see docs/stylesheets/programming.css
+extra_css = [
+  "stylesheets/programming.css",
+]
+
 nav = [
   { "Välkommen" = "README.md" },
   { "Kapitel" = "chapters/README.md" },
