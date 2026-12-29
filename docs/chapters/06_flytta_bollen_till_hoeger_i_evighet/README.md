@@ -63,8 +63,10 @@ sätt `x` till `100`'. `if` är engelska för 'om'.
 
 ![Uppgift 1](flytta_bollen_till_hoeger_i_evigheten_1.png)
 
-Skriv en `if`-sats i programmets kod.
-Skriv `if`-satsen i slutet av `draw`, före den avslutande måsvingen (`}`).
+- Gör bollen större och flytta den nedåt:
+  ändra `ellipse(x, 50, 50, 50)` till `ellipse(x, 100, 100, 100)`
+- Skriv en `if`-sats i programmets kod.
+  Skriv `if`-satsen i slutet av `draw`, före den avslutande måsvingen (`}`)
 
 \pagebreak
 
@@ -82,7 +84,7 @@ void setup()
 
 void draw()
 {
-  ellipse(x,100,100,100);
+  ellipse(x, 100, 100, 100);
   x = x + 1;
   if (x > 200)
   {
@@ -107,7 +109,7 @@ Se till att bollen startar allra längst till vänster i fönstret
 - Ändra `x = 100` till `x = 0` eller `x = -50`: båda är bra.
 
 ```processing
-float x = 50;
+float x = -50;
 
 void setup()
 {
@@ -116,11 +118,11 @@ void setup()
 
 void draw()
 {
-  ellipse(x,100,100,100);
+  ellipse(x, 100, 100, 100);
   x = x + 1;
   if (x > 200)
   {
-    x = 0;
+    x = -50;
   }
 }
 ```
@@ -131,14 +133,17 @@ void draw()
 
 ![Uppgift 3](flytta_bollen_till_hoeger_i_evigheten_3.png)
 
-Se till att bollen åker hela vägen till höger
-innan den hoppar till fönstrets vänstra sida.
+- Flytta bollen uppåt:
+  ändra `ellipse(x, 100, 100, 100)` till `ellipse(x, 50, 100, 100)`
+- Se till att bollen åker hela vägen till höger
+  innan den hoppar till fönstrets vänstra sida
 
 \pagebreak
 
 ### 6.4. Svar
 
-Ändra `if (x > 200)` till `if (x > 650)`.
+- Ändra `ellipse(x, 100, 100, 100)` till `ellipse(x, 50, 100, 100)`
+- Ändra `if (x > 200)` till `if (x > 650)`
 
 ```processing
 float x = -50;
@@ -150,11 +155,11 @@ void setup()
 
 void draw()
 {
-  ellipse(x,50,100,100);
+  ellipse(x, 50, 100, 100);
   x = x + 1;
   if (x > 650)
   {
-    x = 0;
+    x = -50;
   }
 }
 ```
