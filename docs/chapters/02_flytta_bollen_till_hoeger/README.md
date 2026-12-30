@@ -199,13 +199,13 @@ Låt nu bollen börja på höger sida av fönstret och åka åt vänster.
 
 ### 2.6. Svar
 
-För att få bollen att starta på höger sida måste du använda `float x = 500;`
+För att få bollen att starta på höger sida måste du använda `float x = 300;`
 (eller något annat högt tal).
 För att få bollen att åka åt vänster måste du använda `x = x - 1;`.
 Koden blir då:
 
 ```processing
-float x = 200;
+float x = 300;
 
 void setup()
 {
