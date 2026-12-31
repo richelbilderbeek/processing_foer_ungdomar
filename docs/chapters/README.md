@@ -80,3 +80,9 @@ Kpt|Beskrivning
 46 |[En meny](46_meny/README.md)
 47 |[Debug mode](47_debug_mode/README.md)
 48 |['Game Over' och 'Game Won'](48_game_over_and_game_won/README.md)
+
+## Extra kapitel
+
+Kpt|Beskrivning
+---|---------------------------------------------------------------
+49 |[Musklick](49_musklick/README.md)
