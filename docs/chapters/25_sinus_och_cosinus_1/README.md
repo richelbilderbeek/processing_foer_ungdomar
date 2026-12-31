@@ -6,6 +6,29 @@ Under den här lektionen ska vi rita en sinuskurva och en cosinuskurva.
 
 \pagebreak
 
+## Sinus och cosinus 1: vad är sinus och cosinus?
+
+Tänk dig en punkt som går runt i en cirkel.
+Cirkeln har sin mitt i 0 och går från -1 till 1.
+
+![Sinus och cosinus 1: punkten går runt i en cirkel](sinus_och_cosinus_1_cirkel.png)
+
+Vinkeln säger hur långt punkten har gått runt cirkeln:
+
+* cosinus av vinkeln säger hur långt åt höger punkten är
+* sinus av vinkeln säger hur högt upp punkten är
+
+När punkten går runt, går sinus och cosinus upp och ner, mellan -1 och 1.
+Efter ett helt varv börjar allt om igen. Därför blir det en våg!
+
+I Processing skriver du `sin(vinkel)` och `cos(vinkel)`.
+Ett helt varv är då två gånger talet pi, ungefär 6.28.
+
+![Solglasögon](EmojiSunglasses.png) | I Processing blir `y` större nedåt, så där ser vågen ut att vara upp och ner
+:-----------------:|:--------------------------------------------:
+
+\pagebreak
+
 ## Sinus och cosinus 1: uppgift 1
 
 Skriv av den här koden:
@@ -93,7 +116,7 @@ void draw()
 
 Du ser nu ett mönster.
 
-![Sinus och cosinus 3: uppgift 2](sinus_och_cosinus_1_3.png)
+![Sinus och cosinus 1: lösning 3](sinus_och_cosinus_1_3.png)
 
 ```processing
 float x = 0;
@@ -119,7 +142,7 @@ void draw()
 
 ## Sinus och cosinus 1: uppgift 4
 
-* Ersätt `sin(x)` med `sin(x / 100)`
+* Ersätt `sin(x)` med `sin(x / 25)`
 
 ![Sinus och cosinus 1: uppgift 4](sinus_och_cosinus_1_4.png)
 
@@ -172,7 +195,7 @@ void setup()
 
 void draw()
 {
-  final float y = (sin(x / 25) * 50) + (height / 2);
+  final float y = (cos(x / 25) * 50) + (height / 2);
   point(x, y);
   x = x + 1;  
 }
